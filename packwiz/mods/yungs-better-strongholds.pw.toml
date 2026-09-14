@@ -1,13 +1,13 @@
 name = "YUNG's Better Strongholds"
-filename = "YungsBetterStrongholds-26.1.2-NeoForge-6.1.0.jar"
-side = "server"
+filename = "YungsBetterStrongholds-1.20-Forge-4.0.3.jar"
+side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kidLKymU/versions/r6czw4RL/YungsBetterStrongholds-26.1.2-NeoForge-6.1.0.jar"
+url = "https://cdn.modrinth.com/data/kidLKymU/versions/rwiShgsc/YungsBetterStrongholds-1.20-Forge-4.0.3.jar"
 hash-format = "sha512"
-hash = "1733152eb159299f06a583fa1295cd8c7803b1ce33456459793b6f2496075b11f8c8c784664eed472f3b74e201d5651c25e94ac8a0e428759a8aed97464e84af"
+hash = "7fbb51f761ca1a514ce95e9967bcc93c09766a8929f19029390d46b18d7e876c4354d11350a5f8410dc28e485680f4eaf1019e4bd074cff34e8cfc5b232480d4"
 
 [update]
 [update.modrinth]
 mod-id = "kidLKymU"
-version = "r6czw4RL"
+version = "rwiShgsc"

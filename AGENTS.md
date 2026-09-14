@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-A curated Minecraft 26.1.2 modpack for a parent and two children. The pack emphasizes exploration, colony-building, and decoration — with a family-friendly, cooperative experience.
+A curated Minecraft 1.20.1 modpack for a parent and two children. The pack emphasizes exploration, dimension discovery, village enhancement, and decoration — with a family-friendly, cooperative experience.
 
 ## Players & Preferences
 
@@ -13,36 +13,49 @@ A curated Minecraft 26.1.2 modpack for a parent and two children. The pack empha
 ## Required Mod
 
 - **JourneyMap** — essential for all players
-- **Minecraft version: 26.1.2** (stable modding version for 2026, replaces 1.21.1)
-- **Loader: NeoForge 26.1.2** (Forge is dead at 26.x+; NeoForge is the standard)
+- **Minecraft version: 1.20.1** (most mature modding version, largest ecosystem)
+- **Loader: Forge 1.20.1** (or NeoForge 1.20.1 — both supported)
 
 ## Pack Design Principles
 
-0. **Stability first** — prefer well-maintained, compatible mods. Avoid alpha/beta mods or known conflicts.
-1. **Family-friendly** — no horror/gore mods, keep it age-appropriate.
-2. **Performance matters** — include optimization mods (Sodium, Lithium) so it runs well on a range of hardware.
-3. **Cooperative play** — prefer mods that work well in multiplayer/LAN.
+1. **Stability first** — prefer well-maintained, compatible mods. Avoid alpha/beta mods or known conflicts.
+2. **Family-friendly** — no horror/gore mods, keep it age-appropriate.
+3. **Performance matters** — include optimization mods (Embeddium, Radium) so it runs well on a range of hardware.
+4. **Cooperative play** — prefer mods that work well in multiplayer/LAN.
+5. **Vanilla-friendly dimensions** — dimension mods should not add invasive custom skill systems.
 
 ## Mod Categories
 
 | Category | Included Mods |
 |---|---|
-| **Exploration / World Gen** | Biomes O' Plenty, Terralith, Repurposed Structures, Towns and Towers, Lio's Overhauled Villages, Waystones |
-| **Village Enhancement** | Towns and Towers, Lio's Overhauled Villages, More Villagers (if 26.x build verified) |
-| **Decoration / Building** | Macaw's全套 (doors, trapdoors, fences, roofs, furniture, bridges, windows), Beautify: Redesigned |
-| **Mobs / Pets** | Alex's Mobs (NeoForge port), Companion |
-| **Quality of Life** | JourneyMap, JEI, Jade, AppleSkin, BetterF3, Inventory Profiles Next |
-| **Performance** | Optimized FPS (base pack v4.2.0 — 19 performance mods bundled) |
-| **Multiplayer / Server** | FTB Chunks, FTB Teams, FTB Library |
+| **Dimensions** | Twilight Forest, Astral Dimension, The Forgotten Dimensions |
+| **Exploration / World Gen** | Biomes O' Plenty, Terralith, Alex's Caves, YUNG's full suite, Repurposed Structures, Towns and Towers, When Dungeons Arise (+ Seven Seas), Explorify, Dungeons and Taverns, Trek |
+| **Village Enhancement** | CTOV, Lio's Overhauled Villages, Villages & Pillages, Guard Villagers, More Villagers |
+| **Decoration / Building** | Quark, Supplementaries, Macaw's全套 (doors, trapdoors, fences, roofs, furniture, bridges, windows), Handcrafted, Chipped, Beautify, Decorative Blocks, Architect's Palette, Clayworks, Buzzier Bees |
+| **Mobs / Pets** | Alex's Mobs, The Conjurer, Companion, Adorable Hamster Pets, Naturalist, Ecologics, Enderman Overhaul, Domestication Innovation, Critters and Companions, Artifacts |
+| **Farming / Food** | Farmer's Delight, Nether's Delight, Cooking for Blockheads, RightClickHarvest |
+| **Quality of Life** | JourneyMap, Waystones, JEI, Jade, AppleSkin, BetterF3, Inventory Profiles Next, Boss Checklist, FallingTree, Backpacked, Comforts, Chunky, Nature's Compass, Explorer's Compass |
+| **Performance** | Embeddium, Radium, FerriteCore, ModernFix |
+| **Multiplayer / Server** | *(none — FTB Chunks, FTB Teams, FTB Library banned)* |
 
-## Lost Mods (from 1.20.1 plan)
+## Dimension Mods (Vanilla-Friendly)
 
-- Supplementaries, YUNG's mods, CTOV, Decorative Blocks, Let's Do Furniture, Handcrafted, Adorable Hamster Pets — all stuck at 1.21.x or older. Replacements documented in modlist.md.
+All dimension mods are selected for vanilla-friendly gameplay — no invasive skill systems, no custom RPG progression.
+
+> **Removed:** The Bumblezone, Deeper and Darker, Blue Skies, and The Undergarden — already played too much on 26.1.2.
+
+> **Banned:** The Aether, Ad Astra, Let's Do: Candlelight.
+
+| Dimension | Theme | Bosses |
+|---|---|---|
+| Twilight Forest | Enchanted forest | 8 bosses |
+| Astral Dimension | Broken magical world | Void Titan & dungeon bosses |
+| The Forgotten Dimensions | Multiple smaller fantasy realms | Champion bosses |
 
 ## Tech Stack & Tools
 
-- **Mod loader:** NeoForge 26.1.2
-- **Modpack format:** Extends [Optimized FPS](https://modrinth.com/modpack/optimized-fps) v4.2.0 as base performance pack + additional content mods
+- **Mod loader:** Forge 1.20.1 (or NeoForge 1.20.1)
+- **Java:** 17 (required by Minecraft 1.20.x)
 - **Development:** This devcontainer includes opencode.ai for AI-assisted modpack management
 - **Distribution:** Can use a GitHub release with the modpack zip or point to a modrinth/packwiz pack.
 - With the `AI_FUN_TOKEN` environment variable set, the `gh` CLI can be used from the AI environment to automate release creation and asset upload. For example, after tagging a new version and ensuring the `*.mrpack` files exist in the current directory, run:
@@ -71,13 +84,12 @@ The QA role verifies that all mods and configurations work correctly together, p
 
 **Overall Quality Assurance**
 The Architect, in collaboration with QA, ensures that the final modpack is stable, performant, and suitable for presentation to the family and potential wider audience. This includes final testing, documentation polishing, and versioning before release.
-- **Java:** 25 (required by Minecraft 26.x)
 
 **Note:** The Architect role is read‑only. It only delegates and orchestrates tasks; it does not make direct modifications to the codebase or configuration.
 
 ## How the AI Should Help
 
-- Research mods that fit the criteria above — check they're for 26.1.2, open-source, and actively maintained
+- Research mods that fit the criteria above — check they're for 1.20.1, open-source, and actively maintained
 - Suggest additions with brief reasoning for inclusion
 - Resolve conflicts between mods, suggest load order, and recommend config tweaks
 
@@ -85,21 +97,21 @@ The Architect, in collaboration with QA, ensures that the final modpack is stabl
 
 - Run the devcontainer to set up the environment
 - Use opencode to search for mod info, compare mods, or generate configs
-- Git commit messages should describe changes to the modpack (e.g., "rewrite modlist.md for Minecraft 26.1.2")
+- Git commit messages should describe changes to the modpack (e.g., "rewrite modlist.md for Minecraft 1.20.1")
 
 ## Notes
 
 - The repo name `minecraftsummer2026` is the pack name
 - All three players will play together on a LAN world or small server
 - Mods should be balanced — don't make survival too easy, but remove excessive grind
-- Minecraft 26.1 removed obfuscation — modding ecosystem is healthier and faster-moving
+- 1.20.1 is the golden age of modding — most mods are stable and well-tested here
 
 ## Releasing the Modpack
 
 1. **Increment the version** in `packwiz/pack.toml` (`version = "X.Y.Z"`).  
 2. **Export the packs**: run `./build-mrpacks.sh`. This creates  
-   `summer-2026-survival-client-<version>.mrpack` and  
-   `summer-2026-survival-server-<version>.mrpack`.  
+   `autumn2026-summer-2026-survival-client-<version>.mrpack` and  
+   `autumn2026-summer-2026-survival-server-<version>.mrpack`.  
 3. **Commit & tag**:  
    ```bash
    git add packwiz/*.mrpack
@@ -113,5 +125,5 @@ The Architect, in collaboration with QA, ensures that the final modpack is stabl
    - Upload the two `.mrpack` files as assets.  
 
    *(Alternatively, if the `gh` CLI is installed, run:*  
-   `gh release create v1.0.1 --notes "Release notes: bump version to 1.0.1, built client and server mrpacks." --title "Summer 2026 Survival v1.0.1" summer-2026-survival-client-1.0.1.mrpack summer-2026-survival-server-1.0.1.mrpack`*  
-   *to upload assets automatically.)*Version: 1.1.1
+   `gh release create v2.0.0 --notes "Release notes: bump version to 2.0.0, built client and server mrpacks." --title "Summer 2026 Survival v2.0.0" autumn2026-summer-2026-survival-client-2.0.0.mrpack autumn2026-summer-2026-survival-server-2.0.0.mrpack`*  
+   *to upload assets automatically.)*

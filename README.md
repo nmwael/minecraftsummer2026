@@ -1,6 +1,6 @@
 # Summer 2026 Survival
 
-A curated Minecraft **26.1.2** modpack for family-friendly cooperative play — emphasizing exploration, village enhancement, and decoration.
+A curated Minecraft **1.20.1** modpack for family-friendly cooperative play — emphasizing exploration, dimension discovery, village enhancement, and decoration.
 
 ## Players
 
@@ -10,29 +10,40 @@ A curated Minecraft **26.1.2** modpack for family-friendly cooperative play — 
 
 ## Requirements
 
-- Minecraft **26.1.2**
-- Mod loader: **NeoForge 26.1.2**
-- **Java 25** (required by Minecraft 26.x)
+- Minecraft **1.20.1**
+- Mod loader: **Forge 1.20.1** (or NeoForge 1.20.1 — both supported)
+- **Java 17** (required by Minecraft 1.20.x)
 - **JourneyMap** (required)
 
 ## Pack Philosophy
 
 - **Stability first** — well-maintained, compatible mods only
-- **Family-friendly** — age-appropriate content
-- **Performance** — native Sodium + Lithium on NeoForge
+- **Family-friendly** — age-appropriate content, no horror/gore
+- **Performance** — Embeddium + Lithium for smooth framerates
 - **Cooperative** — works great on LAN / small servers
+- **Dimension variety** — multiple unique dimensions to explore, all vanilla-friendly (no invasive skill systems)
+
+## Why 1.20.1?
+
+Minecraft 1.20.1 Forge is the most mature modding version with the largest mod ecosystem. Moving from 26.1.2 to 1.20.1 gives us:
+
+- **Dimension mods** — Blue Skies, The Bumblezone, and more (not available on 26.x)
+- **Restored mods** — Supplementaries, YUNG's full suite, CTOV, When Dungeons Arise, Handcrafted, Chipped, Boss Checklist
+- **Battle-tested stability** — years of community testing on 1.20.1
+- **Full Sodium via Embeddium** — equivalent performance to native Sodium
 
 ## Mod Categories
 
 | Category | Focus |
 |---|---|
-| Exploration / World Gen | Biomes O' Plenty, Terralith, Repurposed Structures, Towns and Towers |
-| Village Enhancement | Towns and Towers, Lio's Overhauled Villages |
-| Decoration / Building | Macaw's全套, Beautify: Redesigned |
-| Mobs / Pets | Alex's Mobs (NeoForge port), Companion |
-| Quality of Life | JEI, Jade, AppleSkin, BetterF3, JourneyMap |
-| Performance | Sodium, Lithium, FerriteCore, ModernFix, C2ME |
-| Multiplayer | FTB Chunks, FTB Teams |
+| **Dimensions** | Twilight Forest, The Aether, Blue Skies, The Undergarden, The Bumblezone, Deeper and Darker |
+| **Exploration / World Gen** | Biomes O' Plenty, Terralith, YUNG's suite, Repurposed Structures, Towns and Towers |
+| **Village Enhancement** | CTOV, Lio's Overhauled Villages, Guard Villagers, More Villagers |
+| **Decoration / Building** | Supplementaries, Macaw's全套, Handcrafted, Chipped, Beautify |
+| **Mobs / Pets** | Alex's Mobs, Companion, Adorable Hamster Pets |
+| **Quality of Life** | JourneyMap, JEI, Jade, AppleSkin, BetterF3, JourneyMap |
+| **Performance** | Embeddium, Lithium, FerriteCore, ModernFix, Occulus |
+| **Multiplayer** | FTB Chunks, FTB Teams |
 
 ## Development
 

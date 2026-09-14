@@ -1,0 +1,13 @@
+name = "The Forgotten Dimensions"
+filename = "TFD v1.441 Release MC1.20.1 Forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iOMf65x8/versions/pFgQWOVL/TFD%20v1.441%20Release%20MC1.20.1%20Forge.jar"
+hash-format = "sha512"
+hash = "051f1318a1a068c99559abc5d3ec4cad2966ea1796d09f5ea90c4733083264ca7144e04f4470273907e7e834768088766a096050eef42e32084fc0fd11430fcd"
+
+[update]
+[update.modrinth]
+mod-id = "iOMf65x8"
+version = "pFgQWOVL"

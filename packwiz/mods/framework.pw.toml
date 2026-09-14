@@ -1,13 +1,13 @@
 name = "Framework"
-filename = "framework-neoforge-26.1.2-0.13.23.jar"
+filename = "framework-forge-1.20.1-0.8.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cfd15b80a72a499f964f12b6ee6f03bef4bf0aab"
+hash = "27347879f8760a7bc0b4bd71977abc50e498811c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7964506
+file-id = 7573740
 project-id = 549225

@@ -1,13 +1,13 @@
 name = "Cristel Lib"
-filename = "cristellib-neoforge-26.1.2-3.1.8.jar"
+filename = "cristellib-1.1.6-forge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cl223EMc/versions/YrhjS3HR/cristellib-neoforge-26.1.2-3.1.8.jar"
+url = "https://cdn.modrinth.com/data/cl223EMc/versions/DOsSK4NK/cristellib-1.1.6-forge.jar"
 hash-format = "sha512"
-hash = "005b63797dd1b771869cd3b6c38b4c2fd98ea752e23353b6fb1a5700582e21ba6b52581d119aa033d0da33ea4991f51a69cc5698bfb0f4a9e683315d01ce02f0"
+hash = "8d5c8bb59be56c49ef0fcc3593862ad09862210e5099f39bf66c29c73f1b54b637ec6e6fa01b2e1409dafe4cc3e2f2e43d9c6113c78372f49d7c2ff71d056ca0"
 
 [update]
 [update.modrinth]
 mod-id = "cl223EMc"
-version = "YrhjS3HR"
+version = "DOsSK4NK"

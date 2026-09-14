@@ -1,0 +1,13 @@
+name = "Companion 🐕"
+filename = "Companion-1.20.1-Forge-5.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4w0EzGRW/versions/O9wod42p/Companion-1.20.1-Forge-5.4.1.jar"
+hash-format = "sha512"
+hash = "fb7a62cec41e0a96bf21507b70aa2b6c9944540a1658f87c2f3e40b3d18e0be514e35ece1dc76fdf9b9f9af97922b8c67ed91ecdfd8a11b90060816e141c2893"
+
+[update]
+[update.modrinth]
+mod-id = "4w0EzGRW"
+version = "O9wod42p"

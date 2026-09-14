@@ -1,13 +1,13 @@
 name = "Macaw's Furniture"
-filename = "mcw-furniture-3.4.2-mc26.1neoforge.jar"
+filename = "mcw-furniture-3.4.1-mc1.20.1forge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/dtWC90iB/versions/u023zH3J/mcw-furniture-3.4.2-mc26.1neoforge.jar"
+url = "https://cdn.modrinth.com/data/dtWC90iB/versions/mvGf4LNK/mcw-furniture-3.4.1-mc1.20.1forge.jar"
 hash-format = "sha512"
-hash = "3b7bfade4819497a9a4da72afe67fd6927c3293cb2b8af144dbdb580ce8440f4deaefe13c44dcd4bec19a9229d2fb702d4cb6f9c9faaa3acd766f47f48e6ce78"
+hash = "8f15825b2a7dbee68f9fde4f6c6d56b0064365832459ac526e8bdf5d00bf5a5348cc19540dc89f2e78b1746941357cc4382ffa409dacca47fe1877a486af60db"
 
 [update]
 [update.modrinth]
 mod-id = "dtWC90iB"
-version = "u023zH3J"
+version = "mvGf4LNK"

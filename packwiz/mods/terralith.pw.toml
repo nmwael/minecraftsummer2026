@@ -1,13 +1,13 @@
 name = "Terralith"
-filename = "Terralith_26.1_v2.6.2_Neoforge.jar"
+filename = "Terralith_1.20.x_v2.5.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/8oi3bsk5/versions/4xxRkKvw/Terralith_26.1_v2.6.2_Neoforge.jar"
+url = "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar"
 hash-format = "sha512"
-hash = "160f310b1c45fea4799ceeb1245d30f62e48852e620a46e1f1e08891bc9537019cae28d68161d3c92920505cec155a7e102b31d8555b769755d559217ecb6fa2"
+hash = "885e171d8b34aae7e142f082d0364285ec5a8e8342f11c60d341f7a94083d5a42c4e30612fe4f9f64d57b484396a3dff3a224e2a2497d4ced8d22f2ad6cd561d"
 
 [update]
 [update.modrinth]
 mod-id = "8oi3bsk5"
-version = "4xxRkKvw"
+version = "WeYhEb5d"

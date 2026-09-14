@@ -1,13 +1,13 @@
 name = "YUNG's Better Mineshafts"
-filename = "YungsBetterMineshafts-26.1.2-NeoForge-6.1.0.jar"
-side = "server"
+filename = "YungsBetterMineshafts-1.20-Forge-4.0.4.jar"
+side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/HjmxVlSr/versions/8MMBHdSy/YungsBetterMineshafts-26.1.2-NeoForge-6.1.0.jar"
+url = "https://cdn.modrinth.com/data/HjmxVlSr/versions/kVO57zxB/YungsBetterMineshafts-1.20-Forge-4.0.4.jar"
 hash-format = "sha512"
-hash = "babcbabfb041f28cd64650dfc579671fc7d314b225f8dba9672c21c8420735fd99c9ffd354d98a6652ebc3e27d72d6830f23985b88c0ef983116c7eb311d2ed9"
+hash = "1e8237e0fc4dd7e00a3ad30c5c02a82eeed63aed4544310cfdee863ac95b626874773f599779b985e6e460869804c036e1336c2720fbb34a3b09445434c063c8"
 
 [update]
 [update.modrinth]
 mod-id = "HjmxVlSr"
-version = "8MMBHdSy"
+version = "kVO57zxB"
