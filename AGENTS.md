@@ -110,8 +110,8 @@ The Architect, in collaboration with QA, ensures that the final modpack is stabl
 
 1. **Increment the version** in `packwiz/pack.toml` (`version = "X.Y.Z"`).  
 2. **Export the packs**: run `./build-mrpacks.sh`. This creates  
-   `autumn2026-summer-2026-survival-client-<version>.mrpack` and  
-   `autumn2026-summer-2026-survival-server-<version>.mrpack`.  
+   `autumn-2026-survival-client-<version>.mrpack` and  
+   `autumn-2026-survival-server-<version>.mrpack`.  
 3. **Commit & tag**:  
    ```bash
    git add packwiz/*.mrpack
@@ -125,5 +125,5 @@ The Architect, in collaboration with QA, ensures that the final modpack is stabl
    - Upload the two `.mrpack` files as assets.  
 
    *(Alternatively, if the `gh` CLI is installed, run:*  
-   `gh release create v2.0.0 --notes "Release notes: bump version to 2.0.0, built client and server mrpacks." --title "Summer 2026 Survival v2.0.0" autumn2026-summer-2026-survival-client-2.0.0.mrpack autumn2026-summer-2026-survival-server-2.0.0.mrpack`*  
+   `gh release create v2.0.0 --notes "Release notes: bump version to 2.0.0, built client and server mrpacks." --title "Summer 2026 Survival v2.0.0" autumn-2026-survival-client-2.0.0.mrpack autumn-2026-survival-server-2.0.0.mrpack`*  
    *to upload assets automatically.)*
