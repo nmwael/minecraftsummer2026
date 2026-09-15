@@ -202,7 +202,7 @@ metafile = true
 
 [[files]]
 file = "mods/fzzy-config.pw.toml"
-hash = "77db38b9f476e5a488532b9fc1c35586e3e1a382bdd901cdc4736c7c36680ff7"
+hash = "fd8f6bd1b04b37de7b7ab7fc03b87510477a27928e6a76e078c60f6844d7606f"
 metafile = true
 
 [[files]]
