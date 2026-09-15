@@ -544,3 +544,8 @@ metafile = true
 file = "mods/zeta.pw.toml"
 hash = "b43f507cffbcc7178b184fa63b2d74fc6b2b8103c4d299ec5633ccf1f5abdafb"
 metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "9a0baee64375869ce532421cf6edd110113276a0eacac07a9c16fba65909faa8"
+metafile = true
