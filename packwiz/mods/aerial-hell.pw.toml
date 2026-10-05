@@ -1,0 +1,13 @@
+name = "Aerial Hell"
+filename = "aerialhell-0.7.7.9_forge1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hvaVU41U/versions/a6wn08af/aerialhell-0.7.7.9_forge1.20.1.jar"
+hash-format = "sha512"
+hash = "c50e85a251d46a34ef89b2d5450599f770ef06eaeaf67370eff624cd94b263cfc8a8bbf3457b649ebd8ad5a0d418a31fdc8521a240a976bfdca1458b0edb1853"
+
+[update]
+[update.modrinth]
+mod-id = "hvaVU41U"
+version = "a6wn08af"

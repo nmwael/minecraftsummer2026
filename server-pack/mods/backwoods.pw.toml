@@ -1,0 +1,13 @@
+name = "Backwoods"
+filename = "the_backwoods-1.6.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vOBTyVQ6/versions/MC4nEJjm/the_backwoods-1.6.0-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "97c1cfd625515bd692c9d6866942b5abd6884cdf68fd0a5f659400a35effd9f659a60913d152ac8fe92564d15d3fad9e7468946d7cbf351a87a2ea5d69d976be"
+
+[update]
+[update.modrinth]
+mod-id = "vOBTyVQ6"
+version = "MC4nEJjm"

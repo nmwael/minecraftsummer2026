@@ -3,7 +3,7 @@
 **Minecraft:** 1.20.1  
 **Loader:** Forge 1.20.1  
 **Java:** 17 (required by 1.20.x)  
-**Last updated:** 2026-09-14
+**Last updated:** 2026-10-05
 
 ---
 
@@ -14,6 +14,10 @@
 | [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | Forge | Enchanted forest dimension with 8 bosses, dungeons, unique biomes. Portal via 2x2 water + diamond. Rock-solid stable. *(CurseForge only)* |
 | [Astral Dimension](https://www.curseforge.com/minecraft/mc-mods/astral-dimension) | Forge | Magical broken dimension with 10 biomes, Void Titan boss, dungeon-style forts. Portal via glowing obsidian frame + Glint & Steel. Requires GeckoLib. *(CurseForge only)* |
 | [The Forgotten Dimensions](https://modrinth.com/mod/the-forgotten-dimensions) | Forge/NeoForge | Several smaller vanilla-flavored fantasy dimensions, each with a "champion" boss. Requires GeckoLib + Curios API. |
+| [Aerial Hell](https://modrinth.com/mod/aerial-hell) | Forge | Sky/floating-island dimension with dungeons and bosses. Classic dungeon-crawler style, cooperative-friendly. Requires Library of Exile. |
+| [The Harvest](https://modrinth.com/mod/the-harvest) | Forge | A dedicated dungeon dimension — loot/mobs focused, good replay value. Standalone. |
+| [Backwoods](https://modrinth.com/mod/backwoods) | Forge | Interconnected liminal-horror dimensions with a sanity-pressure mechanic and eerie "woodbound" entities. Atmospheric rather than gory. Standalone. |
+| [Cataclysm Dimension](https://modrinth.com/mod/cataclysm-dimension) | Forge | Scatters Cataclysm's boss structures across multiple dimensions, giving the fight arenas new contexts. Requires L_Ender's Cataclysm. |
 
 > **Not included — played too much:** The Bumblezone, Deeper and Darker, Blue Skies, and The Undergarden are excluded; the family already played these extensively on the previous pack.
 
@@ -190,6 +194,9 @@
 | [YACL](https://modrinth.com/mod/yacl) | Critters and Companions, various | Config screen API. |
 | [Resourceful Config](https://modrinth.com/mod/resourceful-config) | Enderman Overhaul, various | Required library. |
 | [Curios API](https://modrinth.com/mod/curios) | Artifacts, The Forgotten Dimensions, various | Equipable-slot API (baubles/trinkets). |
+| [Library of Exile](https://modrinth.com/mod/library-of-exile) | Aerial Hell | Required library mod. |
+| [Lionfish API](https://modrinth.com/mod/lionfish-api) | L_Ender's Cataclysm | Lightweight animation API. |
+| [L_Ender's Cataclysm](https://modrinth.com/mod/l_enders-cataclysm) | Cataclysm Dimension | Difficult dungeons, challenging boss fights, powerful items. Required by Cataclysm Dimension. |
 
 ---
 

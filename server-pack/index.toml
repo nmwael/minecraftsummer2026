@@ -6,6 +6,11 @@ hash = "4bc9058a24bbf5cad62702ee9ce76e3f5a87159d5adec9483a7c83b13de2f7f7"
 metafile = true
 
 [[files]]
+file = "mods/aerial-hell.pw.toml"
+hash = "4b59e2ea6b830a555f9bc7d49da112503fb4f95c13c2700e82de50a1bab81cea"
+metafile = true
+
+[[files]]
 file = "mods/alexs-caves.pw.toml"
 hash = "0cbc4b2c6b58b7a94f030ae84f18057e5dc78a17bad429f40b8884926a6ab233"
 metafile = true
@@ -51,6 +56,11 @@ hash = "4d150027e39f0055823580b807b54f442967e6968ece531f561aa9afee757da3"
 metafile = true
 
 [[files]]
+file = "mods/backwoods.pw.toml"
+hash = "7b6207afd7d03530393b9bae1767430efac6bb268e128305224acff23ff480e0"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "3532dc27491200e1b87b5d94e155e082e6aa868e4d13ac3436fe87f9ff92487d"
 metafile = true
@@ -78,6 +88,11 @@ metafile = true
 [[files]]
 file = "mods/buzzier-bees.pw.toml"
 hash = "86aec83567cb69fb2eabc1d0b1e03b97ed3c290bb3b119144b7ea1857b7bd734"
+metafile = true
+
+[[files]]
+file = "mods/cataclysm-dimension.pw.toml"
+hash = "ced1d4046dbaf71e348e6c4fac75959009f4b996aecd3a8424a7d88322850c9c"
 metafile = true
 
 [[files]]
@@ -256,6 +271,21 @@ hash = "70a4ecd9d0c04ad20aeb976c1ee28933ce48a0a1f43df42deafaeb2ad7235297"
 metafile = true
 
 [[files]]
+file = "mods/l_enders-cataclysm.pw.toml"
+hash = "dfdd246954f9bcfbff66668558b17ba5b3e75a12ba6031c441750a472670fbd8"
+metafile = true
+
+[[files]]
+file = "mods/library-of-exile.pw.toml"
+hash = "d70f5c7777551605a32de6225c48c73727185e3b2d146b2e0779bc907988efa2"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "f3b6b7cd660a91a34a4e18010c9eaacaeb7ff306cadfee14431fa25a15b041ec"
+metafile = true
+
+[[files]]
 file = "mods/lios-overhauled-villages.pw.toml"
 hash = "37be72335aa73de8e0f273118497c3e5cb2afc8b21f7efb9dcd9149c3a18e8b1"
 metafile = true
@@ -398,6 +428,11 @@ metafile = true
 [[files]]
 file = "mods/the-forgotten-dimensions.pw.toml"
 hash = "8961a96043c978c0cd101cf3b489667b26c6d3aab78b0a9ec77fe669c8402266"
+metafile = true
+
+[[files]]
+file = "mods/the-harvest.pw.toml"
+hash = "3a623778e123036da9a2c2aa1cc4aad9c4fba087c9c0a0935c31ff6c87e00527"
 metafile = true
 
 [[files]]
