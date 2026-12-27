@@ -1,13 +1,13 @@
 name = "Skniro's Furniture"
-filename = "SkniroFurniture-1.5.1-26.1.2-NeoForge.jar"
+filename = "SkniroFurniture-1.7.3-26.1.2-NeoForge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pezpt98N/versions/zzVLcy82/SkniroFurniture-1.5.1-26.1.2-NeoForge.jar"
+url = "https://cdn.modrinth.com/data/pezpt98N/versions/TFyt9td2/SkniroFurniture-1.7.3-26.1.2-NeoForge.jar"
 hash-format = "sha512"
-hash = "7b58e070e37198aeae6eae86ac917650ffaa6d88719d603e47e437f79e5409548d0de05dcbb80e501b8a6bee08c980e7255248bb3462328c1d66082bee1a4556"
+hash = "b619d085b12f92c19fe7f6ab8569ad6f06cfd714bcfe2de881af90a32b6b37d7721fb26dda90c3fd3237ba61a77b0fc6769b3e5d5f47faf5fa1e73747951e6d2"
 
 [update]
 [update.modrinth]
 mod-id = "pezpt98N"
-version = "zzVLcy82"
+version = "TFyt9td2"

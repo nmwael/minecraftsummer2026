@@ -1,13 +1,13 @@
 name = "YUNG's API"
-filename = "YungsApi-26.1.2-NeoForge-6.1.0.jar"
+filename = "YungsApi-26.1.2-NeoForge-6.1.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ua7DFN59/versions/ZVPSCH63/YungsApi-26.1.2-NeoForge-6.1.0.jar"
+url = "https://cdn.modrinth.com/data/Ua7DFN59/versions/jPWeixDa/YungsApi-26.1.2-NeoForge-6.1.3.jar"
 hash-format = "sha512"
-hash = "626c4303cde75ffa7d2299d075d163c4d325b55b48e1c3bb48523d0c0ab2d140dae472c98df3f8f1bc53e72d8e1871453d10ee6a379db4249bf5488696d71b91"
+hash = "ed1a6f619667dd542db3d340c2a98b82cf69fc7e6f9b5d71f10e3469a683815ca997bd1f43c31f8d1d0cb5c223c5ec94a51b78c8f79dd6b6afc44d1ae9247ce3"
 
 [update]
 [update.modrinth]
 mod-id = "Ua7DFN59"
-version = "ZVPSCH63"
+version = "jPWeixDa"

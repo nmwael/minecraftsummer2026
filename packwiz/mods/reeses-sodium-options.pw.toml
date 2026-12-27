@@ -1,13 +1,13 @@
 name = "Reese's Sodium Options"
-filename = "reeses-sodium-options-neoforge-2.1.0+mc26.1.2.jar"
+filename = "reeses-sodium-options-neoforge-2.2.9+mc26.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Bh37bMuy/versions/6uDeIhtx/reeses-sodium-options-neoforge-2.1.0%2Bmc26.1.2.jar"
+url = "https://cdn.modrinth.com/data/Bh37bMuy/versions/B0MsoArY/reeses-sodium-options-neoforge-2.2.9%2Bmc26.1.2.jar"
 hash-format = "sha512"
-hash = "2780ad7bd116bc0423964089aa7e6add31b6642830490380c1f5d121dd7cd65239c6e1b52e83074c16bd18d5078e4e6d32e988e3fc5c5e322a12b0567e7e1250"
+hash = "0ff36b52c6ac5fc2dae2b46f27575c97665c59b28ca3ef06636786093a0351df156cf12240f8a92ec0149dc7b94a0258412cb20bb3d8241c3aac8f923f77691a"
 
 [update]
 [update.modrinth]
 mod-id = "Bh37bMuy"
-version = "6uDeIhtx"
+version = "B0MsoArY"

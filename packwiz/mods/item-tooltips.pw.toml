@@ -1,13 +1,13 @@
 name = "Item Tooltips"
-filename = "item-tooltips-26.1-r2.3-neoforge.jar"
+filename = "item-tooltips-26.1-r2.4-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/JAn3TQr0/versions/S9bIzJf2/item-tooltips-26.1-r2.3-neoforge.jar"
+url = "https://cdn.modrinth.com/data/JAn3TQr0/versions/92ME91g2/item-tooltips-26.1-r2.4-neoforge.jar"
 hash-format = "sha512"
-hash = "6c5a97c4d14e17ad8b3ea741b4b3a80adf51f91d0558a924bdb1f3fc149c206a55a5be377b4ee1aa092c279b4c145168bb4ea9b55101b4cf490d1e673f405fb0"
+hash = "58664431a6e4e86f785192fa525b37ae193ae8cb576489683ddb6c6b2c2c7921076ae43cbcb72e6196d54744fd0dad757e3a97d6adf765ba9966f9c4f56665e9"
 
 [update]
 [update.modrinth]
 mod-id = "JAn3TQr0"
-version = "S9bIzJf2"
+version = "92ME91g2"

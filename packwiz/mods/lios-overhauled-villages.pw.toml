@@ -1,13 +1,13 @@
 name = "Lios Overhauled Villages"
-filename = "lios_overhauled_villages-0.1.1.jar"
+filename = "lios_overhauled_villages-0.1.3.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/piqpXT8s/versions/x0cOROlt/lios_overhauled_villages-0.1.1.jar"
+url = "https://cdn.modrinth.com/data/piqpXT8s/versions/W0QfM1az/lios_overhauled_villages-0.1.3.jar"
 hash-format = "sha512"
-hash = "b0e6b0175d42dd645274ba3d3ebc11a37e3704967477b8293788e2610ef01bdd4f1a23c6a47a0d3c3814438116d16933421b746457efa1f8a5075220b154b929"
+hash = "f6abd1b99f413835f8141bb46d1597ac9be80866d5d2a12e8e9b6e461fda5c575660182f512fbc281b138e5303cbd28e2d6f512297bd6701f8995362f8f262ed"
 
 [update]
 [update.modrinth]
 mod-id = "piqpXT8s"
-version = "x0cOROlt"
+version = "W0QfM1az"

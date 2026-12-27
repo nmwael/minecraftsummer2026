@@ -1,13 +1,13 @@
 name = "Sodium Extra"
-filename = "sodium-extra-neoforge-0.8.7+mc26.1.1.jar"
+filename = "sodium-extra-neoforge-0.9.6+mc26.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/kmf7RxIU/sodium-extra-neoforge-0.8.7%2Bmc26.1.1.jar"
+url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/WdtrNakd/sodium-extra-neoforge-0.9.6%2Bmc26.1.2.jar"
 hash-format = "sha512"
-hash = "5e491c2b4b884c7c6bb00629737e935b43c6099cfc446e02827b350b2fdc6fba210f57023f1e24d94fa2e4849fcc3b42ce129a38db4b0a3eba9afe53c5e63e55"
+hash = "d4d52dc927052bc3953495cf6c3b374eb7611cf035118c4dcaf6bd4a60cf36face9b6d25106c68c8a162fd59a14e517a4c9548ed824b2c1b94bc3d73a0e64a5b"
 
 [update]
 [update.modrinth]
 mod-id = "PtjYWJkn"
-version = "kmf7RxIU"
+version = "WdtrNakd"

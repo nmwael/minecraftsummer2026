@@ -1,13 +1,13 @@
 name = "MSS - Moog's Soaring Structures"
-filename = "MoogsSoaringStructures-1.21-2.1.2.jar"
+filename = "MoogsSoaringStructures-universal-1.21-2.3.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/RJCLIx7k/versions/i1RQPVjQ/MoogsSoaringStructures-1.21-2.1.2.jar"
+url = "https://cdn.modrinth.com/data/RJCLIx7k/versions/VQMcnp1s/MoogsSoaringStructures-universal-1.21-2.3.1.jar"
 hash-format = "sha512"
-hash = "85e13d55a2f191e0dc88c5e84927cfe0a48878673a6c42badb67ab7189c76112ecfa9ac3d68b2c015f7208086e2873ae69fa029f4a3d31c3bc5170568bf33e56"
+hash = "8515e51185364fe7c0a4bb8de377befe492a3c3f46b6865a1282f7015586018ebb1862ba9a2df2432fa802cb935862d81008ec60d693a92849a39fc85551aa64"
 
 [update]
 [update.modrinth]
 mod-id = "RJCLIx7k"
-version = "i1RQPVjQ"
+version = "VQMcnp1s"

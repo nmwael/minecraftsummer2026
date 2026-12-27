@@ -1,13 +1,13 @@
 name = "Balm"
-filename = "balm-neoforge-26.1.2-26.1.2.7.jar"
+filename = "balm-neoforge-26.1.2-26.1.2.16.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/MBAkmtvl/versions/wMzlsgW9/balm-neoforge-26.1.2-26.1.2.7.jar"
+url = "https://cdn.modrinth.com/data/MBAkmtvl/versions/wBV5FZRc/balm-neoforge-26.1.2-26.1.2.16.jar"
 hash-format = "sha512"
-hash = "e28656c6ae53e8e2cc7792de9dcd6f9657a202fbb7da10f36b1118e7cedaed4242692a9e76a96aca1b449c003559301cbcca14e08c6c64051d787d55fb3adc8c"
+hash = "ab47b9e981a47c2449f47c1e83e4bd7ec8bc4c301c86edd48864a44abc6cc41ca93f510bd6c6a45ec85cc2c0dd91cbd40ed035024063dd1d2263ba0dc09cab74"
 
 [update]
 [update.modrinth]
 mod-id = "MBAkmtvl"
-version = "wMzlsgW9"
+version = "wBV5FZRc"

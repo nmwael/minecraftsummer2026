@@ -1,13 +1,13 @@
 name = "Bloom"
-filename = "bloom-26.1-r2.6-neoforge.jar"
+filename = "bloom-26.1-r2.11-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/FsSlev6X/versions/i4IXgFgZ/bloom-26.1-r2.6-neoforge.jar"
+url = "https://cdn.modrinth.com/data/FsSlev6X/versions/g1LDVvlL/bloom-26.1-r2.11-neoforge.jar"
 hash-format = "sha512"
-hash = "47ebf385343fbac17c58009cbf682c22a8eb5cfe95c949644a482f0408e74fae880f5c8ba7b46d41f50417778cedf5acb738dd56ae2377c344dd96f989c4e6e8"
+hash = "116a9d9420f4606fb91f31a548b94b517d318d02f5af225f5d42bb9862665cb25bf7b9edeb7d307b25f3caec71ee372596625c9b67666e01ca89dd8ae694f9b1"
 
 [update]
 [update.modrinth]
 mod-id = "FsSlev6X"
-version = "i4IXgFgZ"
+version = "g1LDVvlL"
