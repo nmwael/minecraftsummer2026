@@ -3,9 +3,9 @@ filename = "cubeanimals-2.2-26.1.x.jar"
 side = "both"
 
 [download]
+url = "https://mediafilez.forgecdn.net/files/8792/195/cubeanimals-2.2-26.1.x.jar"
 hash-format = "sha1"
-hash = ""
-mode = "metadata:curseforge"
+hash = "a329497046f909ce00394a5f16d8201b1eb6ed5f"
 
 [update]
 [update.curseforge]

@@ -273,7 +273,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube-animals.pw.toml"
-hash = "107fb821dec08ff04b7bade37e290d1fe29089065a5f27b474dccac46d0f2b5e"
+hash = "ddb6235a292332be70c1e53fda0d2314be6032838ca31bd9de841e63c53fd62f"
 metafile = true
 
 [[files]]
