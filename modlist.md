@@ -81,7 +81,6 @@
 
 | Mod | Loader | Notes |
 |---|---|---|
-| [Alex's Mobs Continued](https://modrinth.com/mod/alexs-mobs-continued) | NeoForge | 85+ new creatures with unique behaviors. Continued fork of Alex's Mobs, actively maintained for 26.1.2 NeoForge. v2.3.0 (Nov 2026). Requires [CodxLib](https://modrinth.com/mod/codxlib). |
 | [CodxLib](https://modrinth.com/mod/codxlib) | NeoForge | Library required by Alex's Mobs Continued. v1.6.1 for 26.1.2 NeoForge (Sep 2026). |
 | [Companion](https://modrinth.com/mod/companion) | NeoForge | Pet quality-of-life: pets teleport when hurt, enter portals, heal automatically. Lightweight (~40KB). 26.1.1 NeoForge. |
 | [Realistic Bees](https://modrinth.com/mod/realistic-bees) | NeoForge | Smaller bees (25% size), larger group spawns, bigger hive capacity (20 bees). Configurable. Lightweight. 26.1.x NeoForge. Requires [Collective](https://modrinth.com/mod/collective). |
@@ -159,9 +158,6 @@
 | Mod | Loader | Notes |
 |---|---|---|
 | [FTB Chunks](https://modrinth.com/mod/ftb-chunks) | NeoForge | Claim chunks to prevent griefing. 26.1.2 NeoForge. |
-| [FTB Teams](https://modrinth.com/mod/ftb-teams) | NeoForge | Required by FTB Chunks. Shared claims. 26.1.2 NeoForge. |
-| [FTB Library](https://modrinth.com/mod/ftb-library) | NeoForge | Required dependency for FTB mods. 26.1.2 NeoForge. |
-| [ServerCore](https://modrinth.com/mod/servercore) | NeoForge | Dynamic view distance, mobcap management, entity processing optimization. Lightweight, no client-side impact. v1.5.19+26.1.2 NeoForge. |
 
 ## Category: Library Dependencies
 
