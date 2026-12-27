@@ -1,13 +1,13 @@
 name = "KubeJS"
-filename = "kubejs-neoforge-26.1.2-8.0.3.jar"
+filename = "kubejs-neoforge-26.1.2-8.0.9.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/umyGl7zF/versions/L68K2Wj0/kubejs-neoforge-26.1.2-8.0.3.jar"
+url = "https://cdn.modrinth.com/data/umyGl7zF/versions/ti729rEI/kubejs-neoforge-26.1.2-8.0.9.jar"
 hash-format = "sha512"
-hash = "e0af86bb93c298c099866d122a0a8a8ac36cb7ea250724d08d69aa3557f8ece9a1674bff6e3267773942a4217ad620c728853a414d6deaff5f56e429639ee5a1"
+hash = "0a8c750108bfc677cc28d81747468ffbc442e5ca9becb84ef459b0dc0880746f2a1af50835488a579324954cc55707137637c9f67f073a1350e7dc1657464ca5"
 
 [update]
 [update.modrinth]
 mod-id = "umyGl7zF"
-version = "L68K2Wj0"
+version = "ti729rEI"

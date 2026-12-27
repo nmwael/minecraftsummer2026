@@ -1,13 +1,13 @@
 name = "Lios Seafaring Dungeons"
-filename = "lios_seafaring_dungeons-0.0.6.jar"
+filename = "lios_seafaring_dungeons-0.0.9.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/VFKE55Wa/versions/y227k0d8/lios_seafaring_dungeons-0.0.6.jar"
+url = "https://cdn.modrinth.com/data/VFKE55Wa/versions/lCHscQ53/lios_seafaring_dungeons-0.0.9.jar"
 hash-format = "sha512"
-hash = "446aeccdd2468641a506a031462da0d6d8666a6088396610fcf187db3b003df5c7d55eb0f660e0d4697aa7ed4cb3469be67a3abed2eccbe04603286c575a08a6"
+hash = "6dd32e33d1d4f29a15c39a52b3a72ce0068ae71466551dd007cf93859f9f30e425e1349821c91f17242196e2edd5c6340763f56d3d4c2bd4a5fddde29def0775"
 
 [update]
 [update.modrinth]
 mod-id = "VFKE55Wa"
-version = "y227k0d8"
+version = "lCHscQ53"

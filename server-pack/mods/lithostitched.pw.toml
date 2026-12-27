@@ -1,13 +1,13 @@
 name = "Lithostitched"
-filename = "lithostitched-1.7.12-neoforge-26.1.jar"
+filename = "lithostitched-1.8.1-neoforge-26.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XaDC71GB/versions/TTFc5DdC/lithostitched-1.7.12-neoforge-26.1.jar"
+url = "https://cdn.modrinth.com/data/XaDC71GB/versions/pLlJIqyp/lithostitched-1.8.1-neoforge-26.1.jar"
 hash-format = "sha512"
-hash = "dae771d675511085fcc579bed0a85f1a272956b1b4b6c860bddcf5a69dc08d4bb2c4362b0b2876a0840d64430a26ed9f7213c0066a3aafcdb46d6b4397c1ff29"
+hash = "2d4bec8cda3c9f18f6806bf757c7c9352e86454237b35239d59b11e28a98023a106ea8ecd7137ea46a397f2ff7a5ce1d4e0e532fd53ecda6e6c5e51b0e1c7a61"
 
 [update]
 [update.modrinth]
 mod-id = "XaDC71GB"
-version = "TTFc5DdC"
+version = "pLlJIqyp"

@@ -1,12 +1,12 @@
 name = "Summer 2026 Survival Server"
 author = "minecraftsummer2026"
-version = "1.8.1"
+version = "2.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "eaaa70de1277da7afa530acd9d237a042b615fad5fd4c9ab2061f51cac520095"
+hash = "3e7c5d9ac48bdc4b1b1ea718257c1786ef95295bba3e22637129d826ebf9062c"
 
 [versions]
 minecraft = "26.1.2"

@@ -1,13 +1,13 @@
 name = "Unified API"
-filename = "unified-api-26.1-r4.3-neoforge.jar"
+filename = "unified-api-26.1-1.0-beta-25+neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vWUn8M9s/versions/YzBHh7Q2/unified-api-26.1-r4.3-neoforge.jar"
+url = "https://cdn.modrinth.com/data/vWUn8M9s/versions/a6CoV2hH/unified-api-26.1-1.0-beta-25%2Bneoforge.jar"
 hash-format = "sha512"
-hash = "5f8b078cfef0bc32144f39fa353ee2df13bd6eb5e9823fb72e6e940b2624525b2144c2443fcb2bda478877535427515ac65fd657c0f8cdc41bce563b1da6658e"
+hash = "cb7039694238795be8fbc2bb157ca42b121937b0e57eefdf594ae825a39d9b056e94c33e6a18bc8aff0209a3693eed21382640c5bb08e6ffe83b753211bf1f32"
 
 [update]
 [update.modrinth]
 mod-id = "vWUn8M9s"
-version = "YzBHh7Q2"
+version = "a6CoV2hH"
