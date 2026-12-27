@@ -1,0 +1,13 @@
+name = "Earthmobs"
+filename = "earthmobsmod-26.1.2-29.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XXnAl6q1/versions/MNcGvEv5/earthmobsmod-26.1.2-29.6.0.jar"
+hash-format = "sha512"
+hash = "9724370991886a2711e4ddb443e7db00a89f65863314fd969f10488eaf298c187708da0de4eaca6999a35b7987a08875b69fd1c53ad5021017bec99c4f4ca478"
+
+[update]
+[update.modrinth]
+mod-id = "XXnAl6q1"
+version = "MNcGvEv5"

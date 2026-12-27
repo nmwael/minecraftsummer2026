@@ -21,13 +21,8 @@ file = "kubejs/server_scripts/pet-invulnerability.js"
 hash = "e1e0275aa6ca8310457a3a88ffa045fecb46f9bcc5b0466421c5a3266aef0f67"
 
 [[files]]
-file = "mods/aether-ii.pw.toml"
-hash = "ff372cf70f86e4b9dc4633467f4a6cfa746315000cbfa7ed8937f21ca0487a54"
-metafile = true
-
-[[files]]
-file = "mods/alexs-mobs-neoforge.pw.toml"
-hash = "9698efd7b54a2dd948d16a86e29410bd4127297b93fef89217791a9cd6f3ac4e"
+file = "mods/alexs-mobs-continued.pw.toml"
+hash = "ba0718da4be04ffbbd2267acf2915303ef95ded1d78fbc543613c5b16a6d9e52"
 metafile = true
 
 [[files]]
@@ -222,7 +217,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterend-new-dawn.pw.toml"
-hash = "7ba13877eaea6d20809d2f0f67451f11ecce63e247ea4e61b7866e78f482fc37"
+hash = "d69f9f98c57da256096f2e4af48196a6fbd479d34a6b897a74a78d1307b1961f"
 metafile = true
 
 [[files]]
@@ -251,8 +246,8 @@ hash = "70f380703f9f3a009f007efdcf7909b6d0cfec77393110aa501dde8479509297"
 metafile = true
 
 [[files]]
-file = "mods/citadel-neoforge.pw.toml"
-hash = "6a7cb0f572e043d6bedb47459ed13cb1ab62291663c8614d66c594d64458608b"
+file = "mods/codxlib.pw.toml"
+hash = "f8d1c3fcce700ef7429a0e02501b83c52b7ec5f845131ff831510e2171b32d2d"
 metafile = true
 
 [[files]]
@@ -301,8 +296,8 @@ hash = "a45f44b967c20e9bc292c9c8f5a15833dd05004326059aad1e0f72589b313587"
 metafile = true
 
 [[files]]
-file = "mods/earth-mobs.pw.toml"
-hash = "a84b09a345a0747920170ee52f779fde86aaae0d582d485c70ca9e2af632ffce"
+file = "mods/earthmobs.pw.toml"
+hash = "0562ea27953e367054808aba91f1f68e0ab95dc4182b088f982631131b2c7730"
 metafile = true
 
 [[files]]
@@ -673,11 +668,6 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "fe011ad4d25168b1ac16138184384cfeca21d898e378b281941e3e3014734b97"
-metafile = true
-
-[[files]]
-file = "mods/starter-kit.pw.toml"
-hash = "ddd290f71556983130f59afd525c8d61cd34549450a851f32a340332a1670124"
 metafile = true
 
 [[files]]

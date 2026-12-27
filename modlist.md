@@ -37,7 +37,7 @@
 | [Underground Worlds](https://modrinth.com/mod/underground-worlds) | NeoForge | Adds underground biomes, dungeons, and above-ground structures. Modular & configurable. v3.1.3 for 26.1 NeoForge. Optional deps: TerraBlender, Lithostitched. Uses Lithostitched for biome integration. |
 | [Dungeons Dimensions: Nether](https://modrinth.com/mod/dungeons-dimensions-nether) | NeoForge | Adds terrain and content from Minecraft Dungeons to the Nether — new biomes, decoration blocks. v1.3.3 for 26.1.2 NeoForge. |
 | [Grim kingdoms: Lost structures & ruins](https://modrinth.com/datapack/grim-kingdoms-lost-structures-ruins) | Any (datapack/mod) | 100+ fantasy structures: forts, citadels, castles, towers, ships — with vanilla mobs and hidden items. v2.0.1 for 26.1.2. Compatible with Terralith, BOP. |
-| [The Aether II](https://modrinth.com/mod/aether-ii) | NeoForge | Sky dimension with unique biomes, dungeons, and gear. Full content mod. v26.1.2-alpha.4-neoforge. Embeds Cumulus library. **Alpha** — may have issues. |
+| [BetterEnd: New Dawn](https://modrinth.com/mod/betterend-neoforge) | NeoForge | 25+ new End biomes (Umbrella Jungle, Lantern Woods, Megalake, Crystal Mountains, Painted Mountains, etc.) plus new structures and terrain. v26.1.20 for 26.1.x NeoForge (Dec 2026). Requires BCLib, Lithostitched, and RandomPatch. |
 
 > **Lost:** CTOV, When Dungeons Arise, Stoneholm — still stuck at 1.21.x or older.
 
@@ -81,17 +81,19 @@
 
 | Mod | Loader | Notes |
 |---|---|---|
-| [Alex's Mobs (NeoForge port)](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-neoforge) | NeoForge | 85+ new creatures with unique behaviors. Community port to 26.1+ NeoForge by Astryxion (active, updated weekly). Requires [Citadel (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/citadel-neoforge). |
-| [Citadel (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/citadel-neoforge) | NeoForge | Required by Alex's Mobs. Ported to 26.1. |
+| [Alex's Mobs Continued](https://modrinth.com/mod/alexs-mobs-continued) | NeoForge | 85+ new creatures with unique behaviors. Continued fork of Alex's Mobs, actively maintained for 26.1.2 NeoForge. v2.3.0 (Nov 2026). Requires [CodxLib](https://modrinth.com/mod/codxlib). |
+| [CodxLib](https://modrinth.com/mod/codxlib) | NeoForge | Library required by Alex's Mobs Continued. v1.6.1 for 26.1.2 NeoForge (Sep 2026). |
 | [Companion](https://modrinth.com/mod/companion) | NeoForge | Pet quality-of-life: pets teleport when hurt, enter portals, heal automatically. Lightweight (~40KB). 26.1.1 NeoForge. |
 | [Realistic Bees](https://modrinth.com/mod/realistic-bees) | NeoForge | Smaller bees (25% size), larger group spawns, bigger hive capacity (20 bees). Configurable. Lightweight. 26.1.x NeoForge. Requires [Collective](https://modrinth.com/mod/collective). |
 | [Goblin Traders](https://www.curseforge.com/minecraft/mc-mods/goblin-traders) | NeoForge | Underground goblin traders with rare enchanted gear, XP potions, unique trades. Found in caves (Overworld) and Nether. By MrCrayfish. 26.1.2 NeoForge. Requires [Framework](https://www.curseforge.com/minecraft/mc-mods/framework). |
-| [Earth Mobs](https://www.curseforge.com/minecraft/mc-mods/earth-mobs) | NeoForge | Adds mobs from Minecraft Earth (Moobloom, etc). Requires [Bagus Lib](https://www.curseforge.com/minecraft/mc-mods/bagus-lib). 26.1.2 NeoForge. |
+| [Earthmobs](https://modrinth.com/mod/earthmobs) | NeoForge | Adds mobs from Minecraft Earth (Moobloom, etc). Now on Modrinth for 26.1.2 NeoForge. v26.1.2-29.6.0 (Oct 2026). Requires [Bagus Lib](https://www.curseforge.com/minecraft/mc-mods/bagus-lib). |
 | [Respawning Animals](https://modrinth.com/mod/respawning-animals) | NeoForge | Animals respawn like monsters so they never go extinct. 26.1.x NeoForge. Requires [Puzzles Lib](https://modrinth.com/mod/puzzles-lib). |
 | [Fish of Thieves](https://modrinth.com/mod/fish-of-thieves) | NeoForge | Adds all fish from Sea of Thieves — decorative fish, new fishing mechanics, and fish-based foods. MIT. v2.2.0 for 26.1.2 NeoForge. Family-friendly fishing fun. |
 | [Grimoire of Gaia](https://modrinth.com/mod/grimoire-of-gaia) | NeoForge | Adds 90+ new fantasy mobs (fairies, demons, undead, animals) that spawn naturally. Gives loot drops, unique mechanics. v7.0.0-alpha.2 for 26.1.2 NeoForge. No dependencies. |
+| [Easy NPC](https://modrinth.com/mod/easy-npc) | NeoForge | Custom NPCs with dialogs, trading, and interactions. Create friendly NPCs for villages and bases — hire them, give them roles, set up dialogue trees. Bundle includes Core + Config UI. v7.25.0 for 26.1.2 NeoForge (Dec 2026). Requires Easy NPC: Core + Easy NPC: Configuration UI. |
+| [Cube Animals](https://www.curseforge.com/minecraft/mc-mods/cube-animals) | NeoForge | 29 new animal species — mammals, birds, reptiles, fish, and insects — each with unique mechanics, drops, and behavior. Family-friendly animal variety. v2.2 for 26.1.x NeoForge (Sep 2026). |
 
-> **Lost:** Adorable Hamster Pets (stuck at 1.21.1). No direct replacement yet — the dev plans to port forward. For now, Alex's Mobs + Companion + Earth Mobs + Fish of Thieves + vanilla pets fill the pet slot. Check back for Hamster Pets 26.x port.
+> **Lost:** Adorable Hamster Pets (stuck at 1.21.1). No direct replacement yet — the dev plans to port forward. For now, Alex's Mobs + Companion + Earth Mobs + Fish of Thieves + Cube Animals + vanilla pets fill the pet slot. Check back for Hamster Pets 26.x port.
 
 ---
 
@@ -133,6 +135,7 @@
 | [Backpacked](https://github.com/MrCrayfish/Backpacked) | NeoForge | Backpack with enchantments and cosmetic armor layer. v3.0.4+26.1.2. Requires Framework. Server-authoritative — must be on both client and server. |
 | [Comforts](https://modrinth.com/mod/comforts) | NeoForge | Sleeping bags & hammocks for skipping night anywhere. v15.0.0+26.1.2. Bundles SpectreLib. Server-authoritative — must be on both sides. |
 
+
 ---
 
 ## Category: Performance & Shaders
@@ -166,6 +169,7 @@
 |---|---|---|
 | [CristelLib](https://modrinth.com/mod/cristel-lib) | NeoForge | Required by Towns and Towers. Also provides config UI for Explorify. v3.1.7 for 26.1.2 NeoForge (Jun 2026). |
 | [Balm](https://modrinth.com/mod/balm) | NeoForge | Required by Waystones. Library used by many QoL mods. v26.1.2.5 for 26.1.2 NeoForge (May 2026). |
+| [CodxLib](https://modrinth.com/mod/codxlib) | NeoForge | Required by Alex's Mobs Continued. v1.6.1 for 26.1.2 NeoForge (Sep 2026). |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | NeoForge | Required by Traveler's Titles + YUNG's content mods. Full 26.1.2 NeoForge support. v6.1.0 (Jun 2026). |
 | [Iceberg](https://modrinth.com/mod/iceberg) | NeoForge | Required by Legendary Tooltips. Library for item tooltip utilities. 26.1.x NeoForge. |
 | [Prism](https://modrinth.com/mod/prism-lib) | NeoForge | Required by Legendary Tooltips v1.3+. Config library. 26.1.x NeoForge. |

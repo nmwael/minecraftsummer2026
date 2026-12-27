@@ -1,0 +1,13 @@
+name = "Easy NPC"
+filename = "easy_npc_bundle-neoforge-26.1.2-7.25.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CgGEe1h3/versions/KCf633sY/easy_npc_bundle-neoforge-26.1.2-7.25.0.jar"
+hash-format = "sha512"
+hash = "8faf7325a87390c3368416d96ca2858754f44da60cc8e443580ce339bee816a32dedc97d03e7ab7775ad5c6b4da6c06f2a3ade1721e029ef3cd99f9b4fc46332"
+
+[update]
+[update.modrinth]
+mod-id = "CgGEe1h3"
+version = "KCf633sY"
