@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-JAR="neoforge-26.1.2.130.jar"
+JAR="libraries/net/neoforged/minecraft-server-patched/26.1.2.130/minecraft-server-patched-26.1.2.130.jar"
 INSTALLER="neoforge-26.1.2.130-installer.jar"
 MEMORY="${1:-4G}"
 
