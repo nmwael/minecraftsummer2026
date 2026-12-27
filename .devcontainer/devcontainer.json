@@ -19,7 +19,7 @@
 		"OPENCODE_ZEN_API_KEY": "${localEnv:OPENCODE_ZEN_API_KEY}"
 	},
 
-	"postCreateCommand": "command -v packwiz >/dev/null 2>&1 || { echo 'Installing packwiz...'; curl -fsSL https://go.dev/dl/go1.24.0.linux-amd64.tar.gz -o /tmp/go.tar.gz && sudo tar -C /usr/local -xzf /tmp/go.tar.gz && export PATH=$PATH:/usr/local/go/bin && go install github.com/packwiz/packwiz@latest && sudo cp ~/go/bin/packwiz /usr/local/bin/packwiz && echo 'packwiz installed successfully'; }",
+	"postCreateCommand": "command -v packwiz >/dev/null 2>&1 || { echo 'Installing packwiz...'; curl -fsSL https://go.dev/dl/go1.24.0.linux-amd64.tar.gz -o /tmp/go.tar.gz && sudo tar -C /usr/local -xzf /tmp/go.tar.gz && export PATH=$PATH:/usr/local/go/bin && go install github.com/packwiz/packwiz@latest && sudo cp ~/go/bin/packwiz /usr/local/bin/packwiz && echo 'packwiz installed successfully'; }; command -v sshpass >/dev/null 2>&1 || { echo 'Installing sshpass...'; sudo apt-get update && sudo apt-get install -y gcc make wget tar && cd /tmp && wget -q https://downloads.sourceforge.net/project/sshpass/sshpass/1.09/sshpass-1.09.tar.gz && tar -xzf sshpass-1.09.tar.gz && cd sshpass-1.09 && ./configure && make && sudo make install && cd /tmp && rm -rf sshpass-1.09.tar.gz sshpass-1.09 && echo 'sshpass installed successfully'; }; command -v curl >/dev/null 2>&1 || sudo apt-get install -y curl",
 
 	"customizations": {
 		"vscode": {
