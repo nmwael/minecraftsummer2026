@@ -9,10 +9,6 @@ file = "config/fallingtree-common.json5"
 hash = "ff173162447ea0c3f72573c3278c8c3cebea85430fa7505478568a0e1c0f238c"
 
 [[files]]
-file = "config/modernfix.toml"
-hash = "48a091e717983eb7f2c6fc98b6289fbcf49abf034fb11b12fb27be9eee9abbbe"
-
-[[files]]
 file = "kubejs/server_scripts/croptopia_cfb_compat.js"
 hash = "e19eb6251a4543c376a27db6a9e0b6641b15d226628c065639187e36965cb7a1"
 
@@ -246,13 +242,13 @@ hash = "a55aabe8baa9d6fb93983105dfe8e75b50c541025d27c4241171895d814367e2"
 metafile = true
 
 [[files]]
-file = "mods/codxlib.pw.toml"
-hash = "f8d1c3fcce700ef7429a0e02501b83c52b7ec5f845131ff831510e2171b32d2d"
+file = "mods/cloth-config.pw.toml"
+hash = "2f9c54f8373ac6054e4361d22d7b75d0d0162d06d97c65bd7f3c25b9bf4a4659"
 metafile = true
 
 [[files]]
-file = "mods/cloth-config.pw.toml"
-hash = "2f9c54f8373ac6054e4361d22d7b75d0d0162d06d97c65bd7f3c25b9bf4a4659"
+file = "mods/codxlib.pw.toml"
+hash = "f8d1c3fcce700ef7429a0e02501b83c52b7ec5f845131ff831510e2171b32d2d"
 metafile = true
 
 [[files]]
@@ -281,6 +277,11 @@ hash = "352d90d47ad7fd6718b06a03b7ec47c828e62540288b17b094ef384696ecaae5"
 metafile = true
 
 [[files]]
+file = "mods/cube-animals.pw.toml"
+hash = "107fb821dec08ff04b7bade37e290d1fe29089065a5f27b474dccac46d0f2b5e"
+metafile = true
+
+[[files]]
 file = "mods/dungeon-crawl.pw.toml"
 hash = "df1da6c0033fe229fb75d803b59b200c7a38fa4ae52e7b7163fbae801fdded32"
 metafile = true
@@ -298,6 +299,11 @@ metafile = true
 [[files]]
 file = "mods/earthmobs.pw.toml"
 hash = "0562ea27953e367054808aba91f1f68e0ab95dc4182b088f982631131b2c7730"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc.pw.toml"
+hash = "ad8354eba42024f283b0591dc4b4e22d6abcae95aa3c9db4ba0be2b471b5f93e"
 metafile = true
 
 [[files]]
