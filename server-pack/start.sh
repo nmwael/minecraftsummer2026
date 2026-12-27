@@ -16,7 +16,7 @@ if [ ! -f "$JAR" ]; then
     echo "Downloading NeoForge installer..."
     curl -sSL -o "$INSTALLER" "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.130/neoforge-26.1.2.130-installer.jar"
   fi
-  java -jar "$INSTALLER" --installServer --no-gui
+  java -jar "$INSTALLER" --installServer
 fi
 
 # 2. Accept EULA
