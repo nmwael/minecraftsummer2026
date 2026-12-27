@@ -3,8 +3,8 @@
 # Run this in an empty directory to set up a NeoForge 26.1.2 server.
 set -euo pipefail
 
-SERVER_JAR="neoforge-26.1.2.74-installer.jar"
-SERVER_URL="https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.74/neoforge-26.1.2.74-installer.jar"
+SERVER_JAR="neoforge-26.1.2.76-installer.jar"
+SERVER_URL="https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.76/neoforge-26.1.2.76-installer.jar"
 
 echo "==================================="
 echo " Summer 2026 Survival — Server"
@@ -12,12 +12,12 @@ echo "==================================="
 
 # 1. Download NeoForge installer
 if [ ! -f "$SERVER_JAR" ]; then
-  echo "Downloading NeoForge 26.1.2.74..."
+  echo "Downloading NeoForge 26.1.2.76..."
   curl -sSL -o "$SERVER_JAR" "$SERVER_URL"
 fi
 
 # 2. Install server (no gui, offline)
-if [ ! -f "neoforge-26.1.2.74.jar" ]; then
+if [ ! -f "neoforge-26.1.2.76.jar" ]; then
   echo "Installing NeoForge server..."
   java -jar "$SERVER_JAR" --installServer --no-gui
 fi
