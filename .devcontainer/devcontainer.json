@@ -19,6 +19,8 @@
 		"OPENCODE_ZEN_API_KEY": "${localEnv:OPENCODE_ZEN_API_KEY}"
 	},
 
+	"postCreateCommand": "command -v packwiz >/dev/null 2>&1 || { echo 'Installing packwiz...'; curl -fsSL https://go.dev/dl/go1.24.0.linux-amd64.tar.gz -o /tmp/go.tar.gz && sudo tar -C /usr/local -xzf /tmp/go.tar.gz && export PATH=$PATH:/usr/local/go/bin && go install github.com/packwiz/packwiz@latest && sudo cp ~/go/bin/packwiz /usr/local/bin/packwiz && echo 'packwiz installed successfully'; }",
+
 	"customizations": {
 		"vscode": {
 			"settings": {
