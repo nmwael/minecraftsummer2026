@@ -1,14 +1,32 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-JAR="neoforge-26.1.2.76.jar"
+JAR="neoforge-26.1.2.130.jar"
+INSTALLER="neoforge-26.1.2.130-installer.jar"
 MEMORY="${1:-4G}"
 
+echo "==================================="
+echo " Summer 2026 Survival — Server"
+echo "==================================="
+
+# 1. Install NeoForge if not already installed
 if [ ! -f "$JAR" ]; then
-  echo "Server jar not found. Run setup-server.sh first."
-  exit 1
+  echo "Installing NeoForge 26.1.2.130..."
+  if [ ! -f "$INSTALLER" ]; then
+    echo "Downloading NeoForge installer..."
+    curl -sSL -o "$INSTALLER" "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.130/neoforge-26.1.2.130-installer.jar"
+  fi
+  java -jar "$INSTALLER" --installServer --no-gui
 fi
 
+# 2. Accept EULA
+if [ ! -f "eula.txt" ]; then
+  echo "eula=true" > eula.txt
+  echo "Accepted EULA"
+fi
+
+# 3. Start the server
+echo "Starting server with NeoForge 26.1.2.130..."
 exec java -Xms"$MEMORY" -Xmx"$MEMORY" \
   -XX:+UseG1GC \
   -XX:+ParallelRefProcEnabled \
