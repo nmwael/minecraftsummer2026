@@ -3,7 +3,7 @@ set -euo pipefail
 
 JAR="libraries/net/neoforged/minecraft-server-patched/26.1.2.130/minecraft-server-patched-26.1.2.130.jar"
 INSTALLER="neoforge-26.1.2.130-installer.jar"
-MEMORY="${1:-4G}"
+MEMORY="${1:-10G}"
 
 echo "==================================="
 echo " Summer 2026 Survival — Server"
