@@ -81,7 +81,6 @@
 
 | Mod | Loader | Notes |
 |---|---|---|
-| [CodxLib](https://modrinth.com/mod/codxlib) | NeoForge | Library required by Alex's Mobs Continued. v1.6.1 for 26.1.2 NeoForge (Sep 2026). |
 | [Companion](https://modrinth.com/mod/companion) | NeoForge | Pet quality-of-life: pets teleport when hurt, enter portals, heal automatically. Lightweight (~40KB). 26.1.1 NeoForge. |
 | [Realistic Bees](https://modrinth.com/mod/realistic-bees) | NeoForge | Smaller bees (25% size), larger group spawns, bigger hive capacity (20 bees). Configurable. Lightweight. 26.1.x NeoForge. Requires [Collective](https://modrinth.com/mod/collective). |
 | [Goblin Traders](https://www.curseforge.com/minecraft/mc-mods/goblin-traders) | NeoForge | Underground goblin traders with rare enchanted gear, XP potions, unique trades. Found in caves (Overworld) and Nether. By MrCrayfish. 26.1.2 NeoForge. Requires [Framework](https://www.curseforge.com/minecraft/mc-mods/framework). |
@@ -89,10 +88,10 @@
 | [Respawning Animals](https://modrinth.com/mod/respawning-animals) | NeoForge | Animals respawn like monsters so they never go extinct. 26.1.x NeoForge. Requires [Puzzles Lib](https://modrinth.com/mod/puzzles-lib). |
 | [Fish of Thieves](https://modrinth.com/mod/fish-of-thieves) | NeoForge | Adds all fish from Sea of Thieves — decorative fish, new fishing mechanics, and fish-based foods. MIT. v2.2.0 for 26.1.2 NeoForge. Family-friendly fishing fun. |
 | [Grimoire of Gaia](https://modrinth.com/mod/grimoire-of-gaia) | NeoForge | Adds 90+ new fantasy mobs (fairies, demons, undead, animals) that spawn naturally. Gives loot drops, unique mechanics. v7.0.0-alpha.2 for 26.1.2 NeoForge. No dependencies. |
-| [Easy NPC](https://modrinth.com/mod/easy-npc) | NeoForge | Custom NPCs with dialogs, trading, and interactions. Create friendly NPCs for villages and bases — hire them, give them roles, set up dialogue trees. Bundle includes Core + Config UI. v7.25.0 for 26.1.2 NeoForge (Dec 2026). Requires Easy NPC: Core + Easy NPC: Configuration UI. |
+| [Easy NPC](https://modrinth.com/mod/easy-npc) | NeoForge | Custom NPCs with dialogs, trading, and interactions. Create friendly NPCs for villages and bases — hire them, give them roles, set up dialogue trees. v7.25.0 for 26.1.2 NeoForge (Dec 2026). Bundle + Easy NPC: Core + Easy NPC: Config UI + MezzConfig. |
 | [Cube Animals](https://www.curseforge.com/minecraft/mc-mods/cube-animals) | NeoForge | 29 new animal species — mammals, birds, reptiles, fish, and insects — each with unique mechanics, drops, and behavior. Family-friendly animal variety. v2.2 for 26.1.x NeoForge (Sep 2026). |
 
-> **Lost:** Adorable Hamster Pets (stuck at 1.21.1). No direct replacement yet — the dev plans to port forward. For now, Alex's Mobs + Companion + Earth Mobs + Fish of Thieves + Cube Animals + vanilla pets fill the pet slot. Check back for Hamster Pets 26.x port.
+> **Lost:** Adorable Hamster Pets (stuck at 1.21.1) and Alex's Mobs / Alex's Mobs Continued (Citadel dependency incompatibility on 26.1.2). For now, Companion + Earth Mobs + Fish of Thieves + Cube Animals + vanilla pets fill the pet slot.
 
 ---
 
@@ -133,6 +132,7 @@
 | [FallingTree](https://modrinth.com/mod/fallingtree) | NeoForge | Chop entire trees by breaking one log. Config'd to SHIFT_DOWN mode: logs fall gradually as you cut. 26.1.2 NeoForge. |
 | [Backpacked](https://github.com/MrCrayfish/Backpacked) | NeoForge | Backpack with enchantments and cosmetic armor layer. v3.0.4+26.1.2. Requires Framework. Server-authoritative — must be on both client and server. |
 | [Comforts](https://modrinth.com/mod/comforts) | NeoForge | Sleeping bags & hammocks for skipping night anywhere. v15.0.0+26.1.2. Bundles SpectreLib. Server-authoritative — must be on both sides. |
+| [Better Advanced Tooltips](https://modrinth.com/mod/better-advanced-tooltips) | NeoForge | Tag/component tooltips in F3+H mode. Required by KubeJS on 26.1.2. v2601.1.0-build.11. |
 
 
 ---
@@ -155,9 +155,7 @@
 
 ## Category: Multiplayer / Server
 
-| Mod | Loader | Notes |
-|---|---|---|
-| [FTB Chunks](https://modrinth.com/mod/ftb-chunks) | NeoForge | Claim chunks to prevent griefing. 26.1.2 NeoForge. |
+> FTB Chunks / FTB Teams / FTB Library were removed due to dependency failures on NeoForge 26.1.2.130. LAN/co-op play works with the remaining mods.
 
 ## Category: Library Dependencies
 
@@ -165,7 +163,9 @@
 |---|---|---|
 | [CristelLib](https://modrinth.com/mod/cristel-lib) | NeoForge | Required by Towns and Towers. Also provides config UI for Explorify. v3.1.7 for 26.1.2 NeoForge (Jun 2026). |
 | [Balm](https://modrinth.com/mod/balm) | NeoForge | Required by Waystones. Library used by many QoL mods. v26.1.2.5 for 26.1.2 NeoForge (May 2026). |
-| [CodxLib](https://modrinth.com/mod/codxlib) | NeoForge | Required by Alex's Mobs Continued. v1.6.1 for 26.1.2 NeoForge (Sep 2026). |
+| [Easy NPC: Core](https://modrinth.com/mod/easy-npc-core) | NeoForge | Required by Easy NPC bundle. v7.25.0 for 26.1.2 NeoForge. |
+| [Easy NPC: Config UI](https://modrinth.com/mod/easy-npc-config-ui) | NeoForge | Required by Easy NPC bundle. v7.25.0 for 26.1.2 NeoForge. |
+| [MezzConfig](https://modrinth.com/mod/mezzconfig) | NeoForge | Config library required by Easy NPC: Config UI. v0.7.6 for 26.1.2 NeoForge. |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | NeoForge | Required by Traveler's Titles + YUNG's content mods. Full 26.1.2 NeoForge support. v6.1.0 (Jun 2026). |
 | [Iceberg](https://modrinth.com/mod/iceberg) | NeoForge | Required by Legendary Tooltips. Library for item tooltip utilities. 26.1.x NeoForge. |
 | [Prism](https://modrinth.com/mod/prism-lib) | NeoForge | Required by Legendary Tooltips v1.3+. Config library. 26.1.x NeoForge. |

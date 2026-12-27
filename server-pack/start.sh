@@ -26,7 +26,7 @@ if [ ! -f "eula.txt" ]; then
 fi
 
 # 3. Set JVM memory in user_jvm_args.txt
-if [ ! -f "user_jvm_args.txt" ] || ! grep -q "Xmx" user_jvm_args.txt; then
+if [ ! -f "user_jvm_args.txt" ] || ! grep -q '^[[:space:]]*-Xmx' user_jvm_args.txt; then
   echo "-Xms${MEMORY}" > user_jvm_args.txt
   echo "-Xmx${MEMORY}" >> user_jvm_args.txt
 fi

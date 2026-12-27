@@ -17,11 +17,6 @@ file = "kubejs/server_scripts/pet-invulnerability.js"
 hash = "e1e0275aa6ca8310457a3a88ffa045fecb46f9bcc5b0466421c5a3266aef0f67"
 
 [[files]]
-file = "mods/alexs-mobs-continued.pw.toml"
-hash = "ba0718da4be04ffbbd2267acf2915303ef95ded1d78fbc543613c5b16a6d9e52"
-metafile = true
-
-[[files]]
 file = "mods/amber.pw.toml"
 hash = "1f76a87aa979ac6de2c5b6473620068f6a007b674944adba978ac8fb47612eca"
 metafile = true
@@ -212,6 +207,11 @@ hash = "b84b513a41c03a1135d3ade08bfba806128c7fc5f502688197a0995714dd4def"
 metafile = true
 
 [[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "e219a2af75b5a42ec993ed59c400b0434f463ce0efa500cf0cd3d16e2d490fb7"
+metafile = true
+
+[[files]]
 file = "mods/betterend-new-dawn.pw.toml"
 hash = "d69f9f98c57da256096f2e4af48196a6fbd479d34a6b897a74a78d1307b1961f"
 metafile = true
@@ -244,11 +244,6 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "2f9c54f8373ac6054e4361d22d7b75d0d0162d06d97c65bd7f3c25b9bf4a4659"
-metafile = true
-
-[[files]]
-file = "mods/codxlib.pw.toml"
-hash = "f8d1c3fcce700ef7429a0e02501b83c52b7ec5f845131ff831510e2171b32d2d"
 metafile = true
 
 [[files]]
@@ -299,6 +294,16 @@ metafile = true
 [[files]]
 file = "mods/earthmobs.pw.toml"
 hash = "0562ea27953e367054808aba91f1f68e0ab95dc4182b088f982631131b2c7730"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-config-ui.pw.toml"
+hash = "888e8a8f2f5d9b6d74f9db35b380c5672e5a423f8660a269c57fcbce66eae832"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-core.pw.toml"
+hash = "4becb599ed5c139e46e538fef3e0c15b3f8dcfad6607028c4c062ad3b020d528"
 metafile = true
 
 [[files]]
@@ -394,21 +399,6 @@ metafile = true
 [[files]]
 file = "mods/framework.pw.toml"
 hash = "7862ba2c9352353e96f7408b3ff0fd705ad7f7ef7a67a1f11d952bec8697d549"
-metafile = true
-
-[[files]]
-file = "mods/ftb-chunks-forge.pw.toml"
-hash = "4f1f4a26215197e8aff25016aaea2dddc1d49f063ea6b67817e7f14e43e92459"
-metafile = true
-
-[[files]]
-file = "mods/ftb-library-forge.pw.toml"
-hash = "868f7b6d9439905137ae87cffaa8311de01a405bea152d2c3b664764a2fd2fac"
-metafile = true
-
-[[files]]
-file = "mods/ftb-teams-forge.pw.toml"
-hash = "cb69112ea7c492ee73426fb503af2d834c8bafcd8341188c99ea6dc56d38de6f"
 metafile = true
 
 [[files]]
@@ -574,6 +564,11 @@ metafile = true
 [[files]]
 file = "mods/many-more-ores-and-crafts.pw.toml"
 hash = "5173467aec6f9cc007022cfb334adc60b4cf8233d559f58540d2b9efc786ad26"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "e7d2fdfc0bd3411e8d4890f2b38ed2f9b8cd672abb864d74167d34ff026e6f5d"
 metafile = true
 
 [[files]]
@@ -792,8 +787,8 @@ hash = "0f4f7d756f734b2a3f68b139cda0390264f185913a2507d51cb49e66c7387791"
 
 [[files]]
 file = "setup-server.sh"
-hash = "bb03ed2ef9fd095164821de036ca0389f733803d7dbbf380e1b087783f80a190"
+hash = "52fc73ca65d591b66e8650619021de1be9ad532e489df07bb6e55d06a3e7f9c9"
 
 [[files]]
 file = "start.sh"
-hash = "0c779351612e7b277b0710b4311f9661b5745fce4848338a23318af471149f18"
+hash = "cc0fec536d00c38fae7874abfbaac6ba72c04cac1e5c1ae7e54bb9310eeba23f"
