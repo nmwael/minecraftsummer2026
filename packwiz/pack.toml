@@ -10,7 +10,7 @@ hash = "7561d287cd8bc34a53256d69685aee5ab1d08df9703c0aeb5437280135d85cb4"
 
 [versions]
 minecraft = "26.1.2"
-neoforge = "26.1.2.76"
+neoforge = "26.1.2.130"
 
 [options]
 acceptable-game-versions = ["26.1", "26.1.1", "26.1.2"]
