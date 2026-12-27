@@ -25,29 +25,12 @@ if [ ! -f "eula.txt" ]; then
   echo "Accepted EULA"
 fi
 
-# 3. Start the server
+# 3. Set JVM memory in user_jvm_args.txt
+if [ ! -f "user_jvm_args.txt" ] || ! grep -q "Xmx" user_jvm_args.txt; then
+  echo "-Xms${MEMORY}" > user_jvm_args.txt
+  echo "-Xmx${MEMORY}" >> user_jvm_args.txt
+fi
+
+# 4. Start the server using NeoForge's run.sh (has proper classpath)
 echo "Starting server with NeoForge 26.1.2.130..."
-exec java -Xms"$MEMORY" -Xmx"$MEMORY" \
-  -XX:+UseG1GC \
-  -XX:+ParallelRefProcEnabled \
-  -XX:MaxGCPauseMillis=200 \
-  -XX:+UnlockExperimentalVMOptions \
-  -XX:+DisableExplicitGC \
-  -XX:+AlwaysPreTouch \
-  -XX:+UseStringDeduplication \
-  -XX:+PerfDisableSharedMem \
-  -XX:G1HeapRegionSize=16M \
-  -XX:G1NewSizePercent=30 \
-  -XX:G1MaxNewSizePercent=40 \
-  -XX:G1HeapWastePercent=5 \
-  -XX:G1MixedGCCountTarget=4 \
-  -XX:InitiatingHeapOccupancyPercent=15 \
-  -XX:G1MixedGCLiveThresholdPercent=90 \
-  -XX:G1RSetUpdatingPauseTimePercent=5 \
-  -XX:SurvivorRatio=32 \
-  -XX:MaxTenuringThreshold=1 \
-  -Dfml.readTimeout=120 \
-  -Dsun.rmi.dgc.server.gcInterval=2147483646 \
-  --add-opens java.base/java.util=ALL-UNNAMED \
-  --add-opens java.base/java.lang=ALL-UNNAMED \
-  -jar "$JAR" --nogui
+exec bash run.sh nogui
