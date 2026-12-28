@@ -89,7 +89,7 @@
 | [Fish of Thieves](https://modrinth.com/mod/fish-of-thieves) | NeoForge | Adds all fish from Sea of Thieves — decorative fish, new fishing mechanics, and fish-based foods. MIT. v2.2.0 for 26.1.2 NeoForge. Family-friendly fishing fun. |
 | [Grimoire of Gaia](https://modrinth.com/mod/grimoire-of-gaia) | NeoForge | Adds 90+ new fantasy mobs (fairies, demons, undead, animals) that spawn naturally. Gives loot drops, unique mechanics. v7.0.0-alpha.2 for 26.1.2 NeoForge. No dependencies. |
 | [Easy NPC](https://modrinth.com/mod/easy-npc) | NeoForge | Custom NPCs with dialogs, trading, and interactions. Create friendly NPCs for villages and bases — hire them, give them roles, set up dialogue trees. v7.25.0 for 26.1.2 NeoForge (Dec 2026). Bundle + Easy NPC: Core + Easy NPC: Config UI + MezzConfig. |
-| [Cube Animals](https://www.curseforge.com/minecraft/mc-mods/cube-animals) | NeoForge | 29 new animal species — mammals, birds, reptiles, fish, and insects — each with unique mechanics, drops, and behavior. Family-friendly animal variety. v2.2 for 26.1.x NeoForge (Sep 2026). |
+| [Cube Animals](https://www.curseforge.com/minecraft/mc-mods/cube-animals) | NeoForge | 29 new animal species — mammals, birds, reptiles, fish, and insects — each with unique mechanics, drops, and behavior. Family-friendly animal variety. v2.1b NeoForge build for 26.1.2 (the 2.2/2.3 `26.1.x` files are Fabric-only). |
 
 > **Lost:** Adorable Hamster Pets (stuck at 1.21.1) and Alex's Mobs / Alex's Mobs Continued (Citadel dependency incompatibility on 26.1.2). For now, Companion + Earth Mobs + Fish of Thieves + Cube Animals + vanilla pets fill the pet slot.
 
@@ -141,10 +141,10 @@
 
 | Mod | Loader | Notes |
 |---|---|---|
-| [Sodium](https://modrinth.com/mod/sodium) | NeoForge | Rendering optimization + shader UI. v0.8.10 for 26.1.2 NeoForge. |
-| [Iris Shaders](https://modrinth.com/mod/iris) | NeoForge | Shader pack loader — adds "Shader Packs" button in Video Settings. v1.10.9 for 26.1.x NeoForge. |
-| [Sodium Extra](https://modrinth.com/mod/sodium-extra) | NeoForge | Extra video settings (FPS, weather, animations toggles). |
-| [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | NeoForge | Improved Sodium options UI (search, scrollable pages). |
+| [Sodium](https://modrinth.com/mod/sodium) | NeoForge | Rendering optimization + shader UI. v0.9.2 for 26.1.2 NeoForge (paired with Iris 1.11.4; Sodium 0.9.4 requires Iris >= 1.11.5, which has no 26.1.2 build). |
+| [Iris Shaders](https://modrinth.com/mod/iris) | NeoForge | Shader pack loader — adds "Shader Packs" button in Video Settings. v1.11.4 for 26.1.x NeoForge (latest for 26.1.2). |
+| [Sodium Extra](https://modrinth.com/mod/sodium-extra) | NeoForge | Extra video settings (FPS, weather, animations toggles). v0.9.5 for 26.1.2 NeoForge (matches Sodium 0.9.2). |
+| [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | NeoForge | Improved Sodium options UI (search, scrollable pages). v2.2.6 for 26.1.2 NeoForge (matches Sodium 0.9.2). |
 | [Lithium](https://modrinth.com/mod/lithium) | NeoForge | Server-side physics/AI/tick optimization. |
 | [ModernFix](https://modrinth.com/mod/modernfix) | NeoForge | Memory/performance fixes for modern Minecraft. |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | NeoForge | Memory usage reduction. |

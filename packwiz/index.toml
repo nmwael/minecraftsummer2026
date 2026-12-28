@@ -273,7 +273,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube-animals.pw.toml"
-hash = "ddb6235a292332be70c1e53fda0d2314be6032838ca31bd9de841e63c53fd62f"
+hash = "dc7642281e27455b74242b11d6a8c5011276857172b4a232ccf7b80af91800ce"
 metafile = true
 
 [[files]]
@@ -623,7 +623,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "599d0a2279b2df4ac846ca87b6435883718d01e47ac468378bcaffe976301386"
+hash = "3099bababd335c761aa45cba251909b451b4e1e69a180068eb227a1118a9d5b2"
 metafile = true
 
 [[files]]
@@ -663,12 +663,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "79b092915150284d2db17e4f91d72177f341896d14218f28d66ac553d8bc8561"
+hash = "87c88b8ef3a83d45857e8b5f6ddda98f287c42b656ae188b3591cece7980cff7"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "ec4849f1db1471a4d19cfbaf0e1ccbce4a3a03622361ad96cc71e78f3b9d094f"
+hash = "28ac0a3f463db9b3e3809080dada7e757cbbbb99c75ac99be509ad4d5c4268fa"
 metafile = true
 
 [[files]]

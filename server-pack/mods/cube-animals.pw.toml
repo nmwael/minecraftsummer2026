@@ -1,13 +1,13 @@
 name = "Cube Animals"
-filename = "cubeanimals-2.2-26.1.x.jar"
+filename = "cubeanimals-2.1b-26.1.2-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://mediafilez.forgecdn.net/files/8792/195/cubeanimals-2.2-26.1.x.jar"
+url = "https://mediafilez.forgecdn.net/files/8833/962/cubeanimals-2.1b-26.1.2-neoforge.jar"
 hash-format = "sha1"
-hash = "a329497046f909ce00394a5f16d8201b1eb6ed5f"
+hash = "3b047866818937b4c7835ee8fd3c5dea6ae30ec2"
 
 [update]
 [update.curseforge]
-file-id = 8792195
+file-id = 8833962
 project-id = 1550917
