@@ -9,6 +9,10 @@ file = "config/fallingtree-common.json5"
 hash = "ff173162447ea0c3f72573c3278c8c3cebea85430fa7505478568a0e1c0f238c"
 
 [[files]]
+file = "config/inventoryprofilesnext.toml"
+hash = "e65c059872d6e2a6a65b8b8c67de9463bfe2ba365302106fba85f139c3dfc967"
+
+[[files]]
 file = "kubejs/server_scripts/croptopia_cfb_compat.js"
 hash = "e19eb6251a4543c376a27db6a9e0b6641b15d226628c065639187e36965cb7a1"
 

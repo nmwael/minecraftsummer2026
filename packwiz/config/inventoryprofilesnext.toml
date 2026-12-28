@@ -1,0 +1,5 @@
+[modSettings]
+ignoreDurability = true
+
+[autoRefillSettings]
+audioDurabilityNotification = false
