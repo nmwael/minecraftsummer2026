@@ -1,0 +1,13 @@
+name = "Dawn Of Time"
+filename = "dawnoftimebuilder-neoforge-26.1.2-0.10.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RgWXq0La/versions/JfJLT3xW/dawnoftimebuilder-neoforge-26.1.2-0.10.0.jar"
+hash-format = "sha512"
+hash = "48768686173f3e8cb8f81584f722fa52f2f002125e14cdfe816b9db961e8b2f5703acebd08dfe87906c9d23494b8a60dca0ff0eff291d8e006e1cc36794279d6"
+
+[update]
+[update.modrinth]
+mod-id = "RgWXq0La"
+version = "JfJLT3xW"

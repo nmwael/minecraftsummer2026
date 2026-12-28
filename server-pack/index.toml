@@ -310,6 +310,11 @@ hash = "dc7642281e27455b74242b11d6a8c5011276857172b4a232ccf7b80af91800ce"
 metafile = true
 
 [[files]]
+file = "mods/dawn-of-time.pw.toml"
+hash = "ef87f9dee0a8fb5300042a750c844f133f23e18137fe52015daa6ed56b00fc1f"
+metafile = true
+
+[[files]]
 file = "mods/dungeon-crawl.pw.toml"
 hash = "df1da6c0033fe229fb75d803b59b200c7a38fa4ae52e7b7163fbae801fdded32"
 metafile = true
@@ -432,6 +437,11 @@ metafile = true
 [[files]]
 file = "mods/framework.pw.toml"
 hash = "7862ba2c9352353e96f7408b3ff0fd705ad7f7ef7a67a1f11d952bec8697d549"
+metafile = true
+
+[[files]]
+file = "mods/fusion.pw.toml"
+hash = "b759e8cdaf33225cd07b4f663497ca18e2a63a10749e83ce5c4ec10498ecd0a6"
 metafile = true
 
 [[files]]
