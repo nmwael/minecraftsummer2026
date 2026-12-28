@@ -123,6 +123,8 @@
 | Mod | Loader | Notes |
 |---|---|---|
 | [JourneyMap](https://modrinth.com/mod/journeymap) | NeoForge | Full-screen minimap and world map. **Required.** 26.1 beta available. |
+| [Common Networking](https://modrinth.com/mod/common-network) | NeoForge | Networking library required by JourneyMap. v1.0.23 for 26.1.2 NeoForge. |
+| [Yet Another Config Lib v3](https://modrinth.com/mod/yet-another-config-lib-v3) | NeoForge | Config library required by Fish of Thieves. v3.9.12 for 26.1 NeoForge. |
 | [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | NeoForge | Recipe viewer — essential. 26.1.2 NeoForge available. |
 | [Jade](https://modrinth.com/mod/jade) | NeoForge | Block/entity info on hover. 26.1 NeoForge. |
 | [AppleSkin](https://modrinth.com/mod/appleskin) | NeoForge | Hunger/saturation HUD. 26.2 NeoForge (works on 26.1.2). |

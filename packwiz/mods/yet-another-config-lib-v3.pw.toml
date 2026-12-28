@@ -1,0 +1,13 @@
+name = "Yet Another Config Lib v3"
+filename = "yet_another_config_lib_v3-3.9.12+26.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1eAoo2KR/versions/PnmeODWq/yet_another_config_lib_v3-3.9.12%2B26.1-neoforge.jar"
+hash-format = "sha512"
+hash = "2b8937ecc845f84c398d4b6dea6e206c0f9685589c4c3b70b29cc8f04096ffb3a308915993b7480fb7949a60f8fb4f078349a086266d2e0645f5f2529f39c678"
+
+[update]
+[update.modrinth]
+mod-id = "1eAoo2KR"
+version = "PnmeODWq"

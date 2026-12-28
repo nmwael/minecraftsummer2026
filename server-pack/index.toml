@@ -285,6 +285,11 @@ hash = "40a86e0ee0041ed19a50079e605c4b86f625176d3bdad2412097c58380b1786b"
 metafile = true
 
 [[files]]
+file = "mods/common-networking.pw.toml"
+hash = "cbb7bf1b5d4e50bd5bdd95faa7522d443f70eca35bffbf8f9d87bc7f5995f134"
+metafile = true
+
+[[files]]
 file = "mods/cooking-for-blockheads.pw.toml"
 hash = "dda7d52b5075994c0a919bfdc732e90b2a801d7f94b24be0305a393cef546dc3"
 metafile = true
@@ -772,6 +777,11 @@ metafile = true
 [[files]]
 file = "mods/wunderlib-new-dawn.pw.toml"
 hash = "bac3f8bc2421abd79ac894aa6ab2caa054832d68a3cb14601a7c58484f2c6053"
+metafile = true
+
+[[files]]
+file = "mods/yet-another-config-lib-v3.pw.toml"
+hash = "13070fd284dfa7725dc822c946dbd8fd461b84786edca7e1db80fbb328c3e4c9"
 metafile = true
 
 [[files]]
