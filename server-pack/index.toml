@@ -9,6 +9,34 @@ file = "config/alexsmobs-common.toml"
 hash = "e69520bb365a7a44c1fc9c473cfef5aa7055ee460fff9381d129394ebd175870"
 
 [[files]]
+file = "datapacks/fix-datapack/data/many_more_ores_and_crafts/advancement/amethyst_armor_achievement.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "datapacks/fix-datapack/data/many_more_ores_and_crafts/advancement/amethyst_sword_achievement.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "datapacks/fix-datapack/data/many_more_ores_and_crafts/advancement/emerald_armor_achievement.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "datapacks/fix-datapack/data/many_more_ores_and_crafts/advancement/emerald_sword_achievement.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "datapacks/fix-datapack/data/many_more_ores_and_crafts/advancement/many_more_items_achievement.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "datapacks/fix-datapack/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "1ba422e50ef2aa4cdb6b09ebd61d2cbd2201b16891232e79d28c9a1dd3205ade"
+
+[[files]]
+file = "datapacks/fix-datapack/pack.mcmeta"
+hash = "9a4b365e01f3076f03fc06027d7011f5a6dd4fb8e36f2a72c4e6f71f3110604e"
+
+[[files]]
 file = "kubejs/server_scripts/croptopia_cfb_compat.js"
 hash = "e19eb6251a4543c376a27db6a9e0b6641b15d226628c065639187e36965cb7a1"
 
@@ -699,6 +727,11 @@ metafile = true
 [[files]]
 file = "mods/travelers-titles.pw.toml"
 hash = "011fa8a82b17bf322ec37ee606480c757e13ddafda4e31e58ec98fe10b9acfc2"
+metafile = true
+
+[[files]]
+file = "mods/treeliable.pw.toml"
+hash = "f4c5e1ed146fd033d3bff4073e0e85be4722ccd126f3e887ecc241664a7a9a6b"
 metafile = true
 
 [[files]]

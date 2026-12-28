@@ -90,6 +90,7 @@
 | [Grimoire of Gaia](https://modrinth.com/mod/grimoire-of-gaia) | NeoForge | Adds 90+ new fantasy mobs (fairies, demons, undead, animals) that spawn naturally. Gives loot drops, unique mechanics. v7.0.0-alpha.2 for 26.1.2 NeoForge. No dependencies. |
 | [Easy NPC](https://modrinth.com/mod/easy-npc) | NeoForge | Custom NPCs with dialogs, trading, and interactions. Create friendly NPCs for villages and bases — hire them, give them roles, set up dialogue trees. v7.25.0 for 26.1.2 NeoForge (Dec 2026). Bundle + Easy NPC: Core + Easy NPC: Config UI + MezzConfig. |
 | [Cube Animals](https://www.curseforge.com/minecraft/mc-mods/cube-animals) | NeoForge | 29 new animal species — mammals, birds, reptiles, fish, and insects — each with unique mechanics, drops, and behavior. Family-friendly animal variety. v2.1b NeoForge build for 26.1.2 (the 2.2/2.3 `26.1.x` files are Fabric-only). |
+| [Treeliable](https://modrinth.com/mod/treeliable) | NeoForge | Break one log to fell the whole tree — balanced, configurable tree-chopping (takes the same time as breaking each log by hand). MIT. v1.3.0 for 26.1.2 NeoForge. |
 
 > **Lost:** Adorable Hamster Pets (stuck at 1.21.1) and Alex's Mobs / Alex's Mobs Continued (Citadel dependency incompatibility on 26.1.2). For now, Companion + Earth Mobs + Fish of Thieves + Cube Animals + vanilla pets fill the pet slot.
 

@@ -702,6 +702,11 @@ hash = "011fa8a82b17bf322ec37ee606480c757e13ddafda4e31e58ec98fe10b9acfc2"
 metafile = true
 
 [[files]]
+file = "mods/treeliable.pw.toml"
+hash = "f4c5e1ed146fd033d3bff4073e0e85be4722ccd126f3e887ecc241664a7a9a6b"
+metafile = true
+
+[[files]]
 file = "mods/trek.pw.toml"
 hash = "856519bd5d0f0736c86a2ebbc833b8499075be4b1d6613988f4e5104ba2d9a32"
 metafile = true

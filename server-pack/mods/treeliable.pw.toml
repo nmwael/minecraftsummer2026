@@ -1,0 +1,13 @@
+name = "Treeliable"
+filename = "treeliable-neoforge-26.1.2-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FllppLY0/versions/1uAzZgdX/treeliable-neoforge-26.1.2-1.3.0.jar"
+hash-format = "sha512"
+hash = "682b8f36cc20d80c60aad7a3a7cb68afeb84b3f1d69123bec0b7c6f2ce05ff5c94e703dcb9b91ffe2c96b17fede2ffe1b79b8e0c2b74f89215338c869534730d"
+
+[update]
+[update.modrinth]
+mod-id = "FllppLY0"
+version = "1uAzZgdX"
