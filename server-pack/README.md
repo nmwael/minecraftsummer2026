@@ -1,14 +1,18 @@
 # Summer 2026 Survival — Server
 
-**Minecraft:** 26.1.2 · **Loader:** NeoForge 26.1.2.74 · **Server mods:** 55
+**Minecraft:** 26.1.2 · **Loader:** NeoForge 26.1.2.130 · **Server:** 140 NeoForge mods (client-only mods excluded)
 
 ## Quick Start
 
 ```bash
 sh setup-server.sh   # downloads NeoForge, mods, accepts EULA
-sh start.sh          # starts the server (default 4G RAM)
-sh start.sh 6G       # or with custom memory
+sh start.sh          # starts the server (default 6G RAM, Aikar G1GC flags in user_jvm_args.txt)
+sh start.sh 8G       # or with custom memory
 ```
+
+## Performance defaults
+
+`server.properties` is tuned for a small family server: `view-distance=8`, `no_tick_view_distance=16` (C2ME no-tick chunks), `simulation-distance=6`, `sync-chunk-writes=false`.
 
 ## Client-Only Mods (not on server)
 

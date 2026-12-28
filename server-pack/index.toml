@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "cab3d272498053e0b4624632634850e5261c5654d16bffb6f7a43acec59a92da"
+hash = "b75d881e1424ab2089cd9dbd7b6cc342716ef8d84528df08263aaa3c5b67260e"
 
 [[files]]
 file = "config/alexsmobs-common.toml"
@@ -783,7 +783,7 @@ metafile = true
 
 [[files]]
 file = "server.properties"
-hash = "0f4f7d756f734b2a3f68b139cda0390264f185913a2507d51cb49e66c7387791"
+hash = "dc3ab19a11591102285b6286f5f56336f887f9e87f46a375def491f7052f124a"
 
 [[files]]
 file = "setup-server.sh"
@@ -791,4 +791,8 @@ hash = "52fc73ca65d591b66e8650619021de1be9ad532e489df07bb6e55d06a3e7f9c9"
 
 [[files]]
 file = "start.sh"
-hash = "cc0fec536d00c38fae7874abfbaac6ba72c04cac1e5c1ae7e54bb9310eeba23f"
+hash = "02ee0a7125b7e177d08f977d846bd0045c1ad3c362ad7c1b947a8c0fcae96c35"
+
+[[files]]
+file = "user_jvm_args.txt"
+hash = "bf1dec0f73b9e841463487c9a262632007005b07fabfe4a1bdf81a9c346b6f37"
