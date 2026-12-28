@@ -713,7 +713,7 @@ metafile = true
 
 [[files]]
 file = "mods/trim-patcher.pw.toml"
-hash = "32d53b4bcd67189e05a9f70a18dec670e0004f5f7451769c14e05a94822ca7ea"
+hash = "632d79329617c77522cf39312d96b825f5a866e828e0611ca0596138b445a7a5"
 metafile = true
 
 [[files]]

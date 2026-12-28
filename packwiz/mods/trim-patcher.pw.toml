@@ -1,6 +1,6 @@
 name = "Trim Patcher"
 filename = "Trim Patcher-2.1-mc26.1-neoforge.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/bNK1MS7o/versions/Dx6JqHzq/Trim%20Patcher-2.1-mc26.1-neoforge.jar"
